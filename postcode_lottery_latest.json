@@ -1,125 +1,131 @@
 {
-  "draw_date": "2026-11-27",
-  "winner_count": 20,
+  "draw_date": "2026-11-28",
+  "winner_count": 21,
   "winners": [
     {
+      "category": "Millionaire Street",
+      "location": "Reading",
+      "postcode": "RG30 6AS",
+      "prize": 111111.0
+    },
+    {
       "category": "Daily",
-      "location": "Wolverhampton",
-      "postcode": "WV4 5BW",
+      "location": "Bishopthorpe",
+      "postcode": "YO23 2AD",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Warrington",
-      "postcode": "WA4 2DA",
+      "location": "Swansea",
+      "postcode": "SA5 8JT",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Shrewsbury",
-      "postcode": "SY3 9PF",
+      "location": "Oughtibridge",
+      "postcode": "S35 0BB",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "King's Somborne",
-      "postcode": "SO20 6PE",
+      "location": "Plymouth",
+      "postcode": "PL9 7RJ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Clowne",
-      "postcode": "S43 4SQ",
+      "location": "Boston",
+      "postcode": "PE21 9AS",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Chesterfield",
-      "postcode": "S41 9QS",
+      "location": "Brent",
+      "postcode": "NW6 5PX",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Looe",
-      "postcode": "PL13 1DG",
+      "location": "Newport (Newport)",
+      "postcode": "NP20 5QG",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Peterborough",
-      "postcode": "PE3 7AJ",
+      "location": "Rhayader",
+      "postcode": "LD6 5LR",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Haringey",
-      "postcode": "N17 7AL",
+      "location": "Stroud",
+      "postcode": "GL5 4QW",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Motherwell",
-      "postcode": "ML1 4RH",
+      "location": "Helensburgh",
+      "postcode": "G84 9EU",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Stretford",
-      "postcode": "M32 0TZ",
+      "location": "Glasgow",
+      "postcode": "G51 3DU",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Harrow",
-      "postcode": "HA2 7RW",
+      "location": "Glasgow",
+      "postcode": "G51 2DD",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Cranleigh",
-      "postcode": "GU6 8GS",
+      "location": "Gorebridge and Mayfield",
+      "postcode": "EH23 4TG",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Edinburgh",
-      "postcode": "EH12 7PP",
+      "location": "Brierley Hill",
+      "postcode": "DY5 3HW",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Chickerell",
-      "postcode": "DT3 4LU",
+      "location": "Burton upon Trent",
+      "postcode": "DE13 0HZ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Newport-on-Tay",
-      "postcode": "DD6 8BS",
+      "location": "Kineton",
+      "postcode": "CV35 0LN",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Balsall Common",
-      "postcode": "CV7 7GX",
+      "location": "Kilsby",
+      "postcode": "CV23 8XW",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Rugby",
-      "postcode": "CV23 0QA",
+      "location": "Sawbridgeworth",
+      "postcode": "CM21 0BP",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Harlow",
-      "postcode": "CM19 5ER",
+      "location": "New Milton",
+      "postcode": "BH25 5XT",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Streetly",
-      "postcode": "B74 3SH",
+      "location": "Gomersal and Birkenshaw",
+      "postcode": "BD11 2LY",
       "prize": 1000.0
     }
   ]

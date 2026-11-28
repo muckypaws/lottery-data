@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-11-28T00:02:27.506013Z"
+    "revision": "2026-11-28T20:36:47.983945Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -109,51 +109,51 @@
     },
     "lotto_hotpicks_prizes.csv": {
       "file": "lotto_hotpicks_prizes.csv",
-      "latest_draw": 3227,
+      "latest_draw": 3228,
       "latest_draw_date": null,
-      "rows": 3276,
-      "sha256": "b0160116fc2e096b5a27f049b9f918b31377b81392041e3029d4ba5b64c58e70",
-      "size_bytes": 70615
+      "rows": 3278,
+      "sha256": "ebf693739056d1a5bdaaa00a8410bd64d318497d4a6f579b434f2770821013b4",
+      "size_bytes": 70655
     },
     "lotto_hotpicks_results.csv": {
       "file": "lotto_hotpicks_results.csv",
-      "latest_draw": 3227,
-      "latest_draw_date": "2026-11-25",
-      "rows": 3276,
-      "sha256": "84e366813905da6c714d60088faa1fdf395ef2c6970373568051b2621f17b6bd",
-      "size_bytes": 133090
+      "latest_draw": 3228,
+      "latest_draw_date": "2026-11-28",
+      "rows": 3278,
+      "sha256": "411109e6ead79d6b13d0dd8b161252c43ea1ed4b8053fc7cab9d69ec2b5c5e90",
+      "size_bytes": 133172
     },
     "lotto_prizes.csv": {
       "file": "lotto_prizes.csv",
-      "latest_draw": 3227,
+      "latest_draw": 3228,
       "latest_draw_date": null,
-      "rows": 3276,
-      "sha256": "e7e2ff6a1a3e16850253b6557c2539b4a8bef5baf555e2951bb876a930532839",
-      "size_bytes": 124271
+      "rows": 3278,
+      "sha256": "64684b52fa09b1650276977bd843794bbbc4aec4737583a52f2fa8bec7e6932e",
+      "size_bytes": 124307
     },
     "lotto_results.csv": {
       "file": "lotto_results.csv",
-      "latest_draw": 3227,
-      "latest_draw_date": "2026-11-25",
-      "rows": 3276,
-      "sha256": "d0f62de1e6280af3e5d45542f3e29f71235b39239c68fdede53a1bc5a7be5f52",
-      "size_bytes": 202142
+      "latest_draw": 3228,
+      "latest_draw_date": "2026-11-28",
+      "rows": 3278,
+      "sha256": "a3faf3edae112eec9270845e45f49f29cf7fcc880e6df1562a760bf223602587",
+      "size_bytes": 202250
     },
     "postcode_lottery_prizes.csv": {
       "file": "postcode_lottery_prizes.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-11-27",
-      "rows": 6467,
-      "sha256": "d115f1bb2106c45d519ec3db170410b7065c575c171218ae158b1fe4a66df196",
-      "size_bytes": 183256
+      "latest_draw_date": "2026-11-28",
+      "rows": 6469,
+      "sha256": "448e07a480030b8b15ad8d4ff8fef6a1c649220835edfd3118978fdc2f81d575",
+      "size_bytes": 183319
     },
     "postcode_lottery_results.csv": {
       "file": "postcode_lottery_results.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-11-27",
-      "rows": 65507,
-      "sha256": "6b3fd314ca12d68b6913108648f8964721d92fa8a9af9dd633a679da81a89e99",
-      "size_bytes": 2950583
+      "latest_draw_date": "2026-11-28",
+      "rows": 65528,
+      "sha256": "e7269a5cb6df0e8e8b3b493b59a0db5fe4729dc50afa98fac2cf61f9e65722fc",
+      "size_bytes": 2951570
     },
     "powerball_prizes.csv": {
       "file": "powerball_prizes.csv",
@@ -189,11 +189,11 @@
     },
     "thunderball_results.csv": {
       "file": "thunderball_results.csv",
-      "latest_draw": 4016,
-      "latest_draw_date": "2026-11-27",
-      "rows": 4016,
-      "sha256": "0f1ea910d3adc013f0e8bbff7aba56ff65d5830c4acb8cfc2e24609094baaef3",
-      "size_bytes": 250568
+      "latest_draw": 4017,
+      "latest_draw_date": "2026-11-28",
+      "rows": 4017,
+      "sha256": "1df2417493819cda659f9adc6c6ce6039e4f800c474ea67a3616f2cf0aa700af",
+      "size_bytes": 250629
     }
   },
   "games": {
@@ -250,32 +250,32 @@
     "lotto": {
       "display_name": "Lotto",
       "expected_draw_date": "2026-11-25",
-      "latest_draw": 3227,
-      "latest_draw_date": "2026-11-25",
-      "prizes": "current",
+      "latest_draw": 3228,
+      "latest_draw_date": "2026-11-28",
+      "prizes": "awaiting",
       "publication_due_utc": "2026-11-28T22:15:00Z",
-      "results": "current",
-      "status": "not_due"
+      "results": "awaiting",
+      "status": "awaiting_results"
     },
     "lotto-hotpicks": {
       "display_name": "Lotto HotPicks",
       "expected_draw_date": "2026-11-25",
-      "latest_draw": 3227,
-      "latest_draw_date": "2026-11-25",
-      "prizes": "current",
+      "latest_draw": 3228,
+      "latest_draw_date": "2026-11-28",
+      "prizes": "awaiting",
       "publication_due_utc": "2026-11-28T22:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "awaiting_prizes"
     },
     "postcode-lottery": {
       "display_name": "Postcode Lottery",
-      "expected_draw_date": "2026-11-27",
+      "expected_draw_date": "2026-11-28",
       "latest_draw": null,
-      "latest_draw_date": "2026-11-27",
+      "latest_draw_date": "2026-11-28",
       "prizes": "current",
       "publication_due_utc": "2026-11-28T21:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "powerball": {
       "display_name": "Powerball",
@@ -300,20 +300,20 @@
     "thunderball": {
       "display_name": "Thunderball",
       "expected_draw_date": "2026-11-27",
-      "latest_draw": 4016,
-      "latest_draw_date": "2026-11-27",
+      "latest_draw": 4017,
+      "latest_draw_date": "2026-11-28",
       "prizes": "not_applicable",
       "publication_due_utc": "2026-11-28T22:15:00Z",
       "results": "current",
       "status": "not_due"
     }
   },
-  "generated_utc": "2026-11-28T00:02:27.506013Z",
+  "generated_utc": "2026-11-28T20:36:47.983945Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
     "message": "There's a know issue with the server providing the results to the software this evening 6th October 2026, engineers are working on resolving the issue.",
     "motd_number": 103
   },
-  "status": "current"
+  "status": "partial"
 }
