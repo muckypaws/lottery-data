@@ -1,131 +1,125 @@
 {
-  "draw_date": "2026-11-28",
-  "winner_count": 21,
+  "draw_date": "2026-11-29",
+  "winner_count": 20,
   "winners": [
     {
-      "category": "Millionaire Street",
-      "location": "Reading",
-      "postcode": "RG30 6AS",
-      "prize": 111111.0
-    },
-    {
       "category": "Daily",
-      "location": "Bishopthorpe",
-      "postcode": "YO23 2AD",
+      "location": "Eston",
+      "postcode": "TS6 6XL",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Swansea",
-      "postcode": "SA5 8JT",
+      "location": "Southwark",
+      "postcode": "SE16 3UQ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Oughtibridge",
-      "postcode": "S35 0BB",
+      "location": "Seven Sisters",
+      "postcode": "SA10 9NS",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Plymouth",
-      "postcode": "PL9 7RJ",
+      "location": "Havering",
+      "postcode": "RM12 4EB",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Boston",
-      "postcode": "PE21 9AS",
+      "location": "Chatteris",
+      "postcode": "PE16 6DY",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Brent",
-      "postcode": "NW6 5PX",
+      "location": "Tredegar",
+      "postcode": "NP22 4PF",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Newport (Newport)",
-      "postcode": "NP20 5QG",
+      "location": "Menai Bridge",
+      "postcode": "LL59 5NE",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Rhayader",
-      "postcode": "LD6 5LR",
+      "location": "Heysham",
+      "postcode": "LA3 2WL",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Stroud",
-      "postcode": "GL5 4QW",
+      "location": "Liverpool",
+      "postcode": "L18 3EQ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Helensburgh",
-      "postcode": "G84 9EU",
+      "location": "Brighouse",
+      "postcode": "HD6 3LE",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Glasgow",
-      "postcode": "G51 3DU",
+      "location": "Huddersfield",
+      "postcode": "HD4 6RH",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Glasgow",
-      "postcode": "G51 2DD",
+      "location": "Harrow",
+      "postcode": "HA7 4AH",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Gorebridge and Mayfield",
-      "postcode": "EH23 4TG",
+      "location": "Cheltenham",
+      "postcode": "GL52 6RR",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Brierley Hill",
-      "postcode": "DY5 3HW",
+      "location": "Tewkesbury",
+      "postcode": "GL20 7PA",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Burton upon Trent",
-      "postcode": "DE13 0HZ",
+      "location": "Bradworthy",
+      "postcode": "EX22 7RX",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Kineton",
-      "postcode": "CV35 0LN",
+      "location": "Newton Aycliffe",
+      "postcode": "DL5 4NS",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Kilsby",
-      "postcode": "CV23 8XW",
+      "location": "Folkestone",
+      "postcode": "CT20 3PJ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Sawbridgeworth",
-      "postcode": "CM21 0BP",
+      "location": "Barry (Vale of Glamorgan)",
+      "postcode": "CF63 1FH",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "New Milton",
-      "postcode": "BH25 5XT",
+      "location": "Tonypandy",
+      "postcode": "CF40 1PP",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Gomersal and Birkenshaw",
-      "postcode": "BD11 2LY",
+      "location": "Bromley",
+      "postcode": "BR2 8FD",
       "prize": 1000.0
     }
   ]

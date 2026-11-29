@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-11-29T08:33:24.747276Z"
+    "revision": "2026-11-29T22:02:19.377087Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -142,18 +142,18 @@
     "postcode_lottery_prizes.csv": {
       "file": "postcode_lottery_prizes.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-11-28",
-      "rows": 6469,
-      "sha256": "448e07a480030b8b15ad8d4ff8fef6a1c649220835edfd3118978fdc2f81d575",
-      "size_bytes": 183319
+      "latest_draw_date": "2026-11-29",
+      "rows": 6470,
+      "sha256": "52309d2ed31ea6c232a7f0225cbd5dc784a6bcdb1aff3600dc4c411990512ccc",
+      "size_bytes": 183343
     },
     "postcode_lottery_results.csv": {
       "file": "postcode_lottery_results.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-11-28",
-      "rows": 65528,
-      "sha256": "e7269a5cb6df0e8e8b3b493b59a0db5fe4729dc50afa98fac2cf61f9e65722fc",
-      "size_bytes": 2951570
+      "latest_draw_date": "2026-11-29",
+      "rows": 65548,
+      "sha256": "996e3d5bd778d308d6f710a63ad8f67b0035ec322f5901a4d887a06c14bcff38",
+      "size_bytes": 2952485
     },
     "powerball_prizes.csv": {
       "file": "powerball_prizes.csv",
@@ -269,23 +269,23 @@
     },
     "postcode-lottery": {
       "display_name": "Postcode Lottery",
-      "expected_draw_date": "2026-11-28",
+      "expected_draw_date": "2026-11-29",
       "latest_draw": null,
-      "latest_draw_date": "2026-11-28",
+      "latest_draw_date": "2026-11-29",
       "prizes": "current",
       "publication_due_utc": "2026-11-29T21:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "powerball": {
       "display_name": "Powerball",
-      "expected_draw_date": "2026-11-26",
+      "expected_draw_date": "2026-11-29",
       "latest_draw": 56,
       "latest_draw_date": "2026-11-29",
       "prizes": "current",
       "publication_due_utc": "2026-11-29T13:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "set-for-life": {
       "display_name": "Set For Life",
@@ -308,7 +308,7 @@
       "status": "current"
     }
   },
-  "generated_utc": "2026-11-29T08:33:24.747276Z",
+  "generated_utc": "2026-11-29T22:02:19.377087Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
