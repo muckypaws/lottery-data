@@ -1,125 +1,125 @@
 {
-  "draw_date": "2026-12-02",
+  "draw_date": "2026-12-03",
   "winner_count": 20,
   "winners": [
     {
       "category": "Daily",
-      "location": "North Curry",
-      "postcode": "TA3 6JY",
+      "location": "Pocklington",
+      "postcode": "YO42 2FD",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Waterlooville",
-      "postcode": "PO7 5SS",
+      "location": "York",
+      "postcode": "YO10 3BG",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Fareham",
-      "postcode": "PO15 5NF",
+      "location": "Chesterfield",
+      "postcode": "S40 2NG",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Dùn Obhainn",
-      "postcode": "PA23 7LF",
+      "location": "Sheffield",
+      "postcode": "S2 3PE",
+      "prize": 1000.0
+    },
+    {
+      "category": "Daily",
+      "location": "Twyford (Wokingham)",
+      "postcode": "RG10 0ST",
+      "prize": 1000.0
+    },
+    {
+      "category": "Daily",
+      "location": "Ryde",
+      "postcode": "PO33 2DX",
+      "prize": 1000.0
+    },
+    {
+      "category": "Daily",
+      "location": "Uppermill",
+      "postcode": "OL3 7EE",
       "prize": 1000.0
     },
     {
       "category": "Daily",
       "location": "Northampton",
-      "postcode": "NN4 9YJ",
+      "postcode": "NN3 8QA",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Sleaford",
-      "postcode": "NG34 7TH",
+      "location": "Beeston (Broxtowe)",
+      "postcode": "NG9 3RF",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Hackney",
-      "postcode": "N16 5QU",
+      "location": "Rainworth",
+      "postcode": "NG21 0HT",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Maidstone",
-      "postcode": "ME16 0AE",
+      "location": "Llanfairfechan",
+      "postcode": "LL33 0BU",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Wythenshawe",
-      "postcode": "M23 9NZ",
+      "location": "Dunfermline",
+      "postcode": "KY11 8EY",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Wythenshawe",
-      "postcode": "M23 9FJ",
+      "location": "Kingston upon Hull",
+      "postcode": "HU9 3BL",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Wythenshawe",
-      "postcode": "M22 4WJ",
+      "location": "Holsworthy",
+      "postcode": "EX22 6BH",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Morley (Leeds)",
-      "postcode": "LS27 9HU",
+      "location": "Derby",
+      "postcode": "DE23 8SJ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Kilmarnock",
-      "postcode": "KA1 3EG",
+      "location": "Folkestone",
+      "postcode": "CT20 3XP",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Hebden Bridge",
-      "postcode": "HX7 7JB",
+      "location": "Ellesmere Port",
+      "postcode": "CH65 5DB",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Aylesbury",
-      "postcode": "HP19 7XF",
+      "location": "Weston-super-Mare",
+      "postcode": "BS22 8QG",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Aldershot",
-      "postcode": "GU11 3HH",
+      "location": "Brighton and Hove",
+      "postcode": "BN3 4QU",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Kirkliston",
-      "postcode": "EH29 9BQ",
-      "prize": 1000.0
-    },
-    {
-      "category": "Daily",
-      "location": "Dundee",
-      "postcode": "DD2 2AN",
-      "prize": 1000.0
-    },
-    {
-      "category": "Daily",
-      "location": "Althorne",
-      "postcode": "CM3 6DP",
-      "prize": 1000.0
-    },
-    {
-      "category": "Daily",
-      "location": "Workington",
-      "postcode": "CA14 2XU",
+      "location": "Stonehaven",
+      "postcode": "AB39 2HG",
       "prize": 1000.0
     }
   ]
