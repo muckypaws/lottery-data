@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-03T22:04:45.851022Z"
+    "revision": "2026-12-04T00:02:09.808563Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -203,9 +203,9 @@
       "latest_draw": 2003,
       "latest_draw_date": "2026-12-01",
       "prizes": "current",
-      "publication_due_utc": "2026-12-01T23:15:00Z",
+      "publication_due_utc": "2026-12-04T23:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "euromillions-hotpicks": {
       "display_name": "EuroMillions HotPicks",
@@ -213,9 +213,9 @@
       "latest_draw": 2003,
       "latest_draw_date": "2026-12-01",
       "prizes": "current",
-      "publication_due_utc": "2026-12-01T23:15:00Z",
+      "publication_due_utc": "2026-12-04T23:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "irish-lotto": {
       "display_name": "Irish Lotto",
@@ -273,9 +273,9 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-03",
       "prizes": "current",
-      "publication_due_utc": "2026-12-03T21:15:00Z",
+      "publication_due_utc": "2026-12-04T21:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "powerball": {
       "display_name": "Powerball",
@@ -303,12 +303,12 @@
       "latest_draw": 4019,
       "latest_draw_date": "2026-12-02",
       "prizes": "not_applicable",
-      "publication_due_utc": "2026-12-02T22:15:00Z",
+      "publication_due_utc": "2026-12-04T22:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     }
   },
-  "generated_utc": "2026-12-03T22:04:45.851022Z",
+  "generated_utc": "2026-12-04T00:02:09.808563Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
