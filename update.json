@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-04T00:02:09.808563Z"
+    "revision": "2026-12-04T20:36:57.926688Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -142,18 +142,18 @@
     "postcode_lottery_prizes.csv": {
       "file": "postcode_lottery_prizes.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-03",
-      "rows": 6474,
-      "sha256": "ddd4e5313b2653675f889dc7c5d0cc9a091cbc2b6159e5669339e8c86c33b987",
-      "size_bytes": 183439
+      "latest_draw_date": "2026-12-04",
+      "rows": 6475,
+      "sha256": "938c567ed9373ed95d287e57e30fcdbb7017624d55153148d3ab28d23ab7939a",
+      "size_bytes": 183463
     },
     "postcode_lottery_results.csv": {
       "file": "postcode_lottery_results.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-03",
-      "rows": 65628,
-      "sha256": "db1d7460abbf322c4c6aee2915cfedc1e4db75c1616f9f19e98c8da3b1a2adb1",
-      "size_bytes": 2956180
+      "latest_draw_date": "2026-12-04",
+      "rows": 65648,
+      "sha256": "3192ea7f6ed13761fac6cc99fead76f63a3d40f822578adc235b738b2d944561",
+      "size_bytes": 2957102
     },
     "powerball_prizes.csv": {
       "file": "powerball_prizes.csv",
@@ -189,11 +189,11 @@
     },
     "thunderball_results.csv": {
       "file": "thunderball_results.csv",
-      "latest_draw": 4019,
-      "latest_draw_date": "2026-12-02",
-      "rows": 4019,
-      "sha256": "08fdbb87494796c688b05492ce6eac4f3df6f9fb471e137aece2b6abf5fa3664",
-      "size_bytes": 250750
+      "latest_draw": 4020,
+      "latest_draw_date": "2026-12-04",
+      "rows": 4020,
+      "sha256": "dbc11c8d5936b6cec37a02cd945023bd91a1deb72db43c2dddd26b84e23725f7",
+      "size_bytes": 250808
     }
   },
   "games": {
@@ -269,13 +269,13 @@
     },
     "postcode-lottery": {
       "display_name": "Postcode Lottery",
-      "expected_draw_date": "2026-12-03",
+      "expected_draw_date": "2026-12-04",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-03",
+      "latest_draw_date": "2026-12-04",
       "prizes": "current",
       "publication_due_utc": "2026-12-04T21:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "powerball": {
       "display_name": "Powerball",
@@ -300,15 +300,15 @@
     "thunderball": {
       "display_name": "Thunderball",
       "expected_draw_date": "2026-12-02",
-      "latest_draw": 4019,
-      "latest_draw_date": "2026-12-02",
+      "latest_draw": 4020,
+      "latest_draw_date": "2026-12-04",
       "prizes": "not_applicable",
       "publication_due_utc": "2026-12-04T22:15:00Z",
       "results": "current",
       "status": "not_due"
     }
   },
-  "generated_utc": "2026-12-04T00:02:09.808563Z",
+  "generated_utc": "2026-12-04T20:36:57.926688Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
