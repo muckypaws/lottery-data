@@ -1,55 +1,55 @@
 {
   "data": {
-    "revision": "2026-12-08T20:36:24.469820Z"
+    "revision": "2026-12-08T22:06:21.974761Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
       "file": "euromillions_hotpicks_prizes.csv",
-      "latest_draw": 2004,
+      "latest_draw": 2005,
       "latest_draw_date": null,
-      "rows": 2004,
-      "sha256": "a86e1824bb151b276862e29098660dd428a96e0f841082283267bc4a7d2828dd",
-      "size_bytes": 43240
+      "rows": 2005,
+      "sha256": "6dfff0a7b15836bf4ee2bb4d1f96e99eb5273e25d192f686052ef36145519a3d",
+      "size_bytes": 43311
     },
     "euromillions_hotpicks_results.csv": {
       "file": "euromillions_hotpicks_results.csv",
-      "latest_draw": 2004,
-      "latest_draw_date": "2026-12-04",
-      "rows": 2004,
-      "sha256": "878429fd4f89124eeb8fb4170f95ef414da321628bd21453f9996c0a046c027c",
-      "size_bytes": 73413
+      "latest_draw": 2005,
+      "latest_draw_date": "2026-12-08",
+      "rows": 2005,
+      "sha256": "f3da27bf313e3a7e36632da256de93d4acb1c4b9976cccb593a9e8fccbb86060",
+      "size_bytes": 73458
     },
     "euromillions_prizes.csv": {
       "file": "euromillions_prizes.csv",
-      "latest_draw": 2004,
+      "latest_draw": 2005,
       "latest_draw_date": null,
-      "rows": 2004,
-      "sha256": "ff84f0ca6fa4ab156810b5c66c9c4b566df25f3cc3a311f5ae43c721b3d4c49c",
-      "size_bytes": 165624
+      "rows": 2005,
+      "sha256": "82a5819569bbd5922c35be0e9699f506c6817048903f6174250c0df8f453dbb3",
+      "size_bytes": 165701
     },
     "euromillions_raffles.csv": {
       "file": "euromillions_raffles.csv",
-      "latest_draw": 2004,
+      "latest_draw": 2005,
       "latest_draw_date": null,
-      "rows": 3288,
-      "sha256": "df792364a8fdf0b8c6d6f6b1ba40d1c48b907cab78c801349ac895f4457c59be",
-      "size_bytes": 55258
+      "rows": 3289,
+      "sha256": "a6a0fddc9dcbdca80a0268f01f55b080f16c9595b3c8ee47663bde15d7cda6dd",
+      "size_bytes": 55275
     },
     "euromillions_results.csv": {
       "file": "euromillions_results.csv",
-      "latest_draw": 2004,
-      "latest_draw_date": "2026-12-04",
-      "rows": 2004,
-      "sha256": "f16cb017e77bc4fc3a78acea1d1e22029556048f7a7a1a01b9d499cfc8634b10",
-      "size_bytes": 99963
+      "latest_draw": 2005,
+      "latest_draw_date": "2026-12-08",
+      "rows": 2005,
+      "sha256": "152556050de3977d53400117b420007b778cba9dd1be482fbee7dbfdb0577fe7",
+      "size_bytes": 100017
     },
     "euromillions_winners.csv": {
       "file": "euromillions_winners.csv",
-      "latest_draw": 2004,
+      "latest_draw": 2005,
       "latest_draw_date": null,
-      "rows": 2004,
-      "sha256": "329f8bed723ac22c5b3c958338486f35486e43c0830399c33f04469414086de5",
-      "size_bytes": 135196
+      "rows": 2005,
+      "sha256": "5186a9d44e40cf69c8103f43bc5c6d1903bda9480283abf886b46c8db9e9bc21",
+      "size_bytes": 135266
     },
     "irish_lotto_plus1_prizes.csv": {
       "file": "irish_lotto_plus1_prizes.csv",
@@ -199,23 +199,23 @@
   "games": {
     "euromillions": {
       "display_name": "EuroMillions",
-      "expected_draw_date": "2026-12-04",
-      "latest_draw": 2004,
-      "latest_draw_date": "2026-12-04",
+      "expected_draw_date": "2026-12-08",
+      "latest_draw": 2005,
+      "latest_draw_date": "2026-12-08",
       "prizes": "current",
       "publication_due_utc": "2026-12-08T23:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "euromillions-hotpicks": {
       "display_name": "EuroMillions HotPicks",
-      "expected_draw_date": "2026-12-04",
-      "latest_draw": 2004,
-      "latest_draw_date": "2026-12-04",
+      "expected_draw_date": "2026-12-08",
+      "latest_draw": 2005,
+      "latest_draw_date": "2026-12-08",
       "prizes": "current",
       "publication_due_utc": "2026-12-08T23:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "irish-lotto": {
       "display_name": "Irish Lotto",
@@ -299,16 +299,16 @@
     },
     "thunderball": {
       "display_name": "Thunderball",
-      "expected_draw_date": "2026-12-05",
+      "expected_draw_date": "2026-12-08",
       "latest_draw": 4022,
       "latest_draw_date": "2026-12-08",
       "prizes": "not_applicable",
       "publication_due_utc": "2026-12-08T22:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     }
   },
-  "generated_utc": "2026-12-08T20:36:24.469820Z",
+  "generated_utc": "2026-12-08T22:06:21.974761Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
