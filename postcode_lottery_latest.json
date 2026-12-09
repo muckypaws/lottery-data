@@ -1,125 +1,125 @@
 {
-  "draw_date": "2026-12-08",
+  "draw_date": "2026-12-09",
   "winner_count": 20,
   "winners": [
     {
       "category": "Daily",
-      "location": "Thirsk",
-      "postcode": "YO7 2NL",
+      "location": "Scarborough",
+      "postcode": "YO11 1NH",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Bridgnorth",
-      "postcode": "WV16 4RF",
+      "location": "Aldridge",
+      "postcode": "WS9 0QA",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Bramley",
-      "postcode": "RG26 5AP",
+      "location": "Droitwich Spa",
+      "postcode": "WR9 8AX",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Freshwater and Totland",
-      "postcode": "PO40 9JP",
+      "location": "Hindley",
+      "postcode": "WN2 3BW",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Worlingham",
-      "postcode": "NR34 7EJ",
+      "location": "Wakefield",
+      "postcode": "WF1 4BX",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Northampton",
-      "postcode": "NN1 2ET",
+      "location": "Milford on Sea",
+      "postcode": "SO41 0UZ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Nottingham",
-      "postcode": "NG5 9PQ",
+      "location": "Botley",
+      "postcode": "SO32 2RG",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Grantham",
-      "postcode": "NG31 9UA",
+      "location": "Stalybridge",
+      "postcode": "SK15 2DY",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Gateshead",
-      "postcode": "NE9 6UA",
+      "location": "Chorley",
+      "postcode": "PR6 8QS",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Manchester",
-      "postcode": "M18 7PY",
+      "location": "Haringey",
+      "postcode": "N8 9DX",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Leeds",
-      "postcode": "LS14 6DG",
+      "location": "Hackney",
+      "postcode": "N16 5NZ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Nailsworth",
-      "postcode": "GL6 0HQ",
+      "location": "Milton Keynes",
+      "postcode": "MK8 1LP",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Tewkesbury",
-      "postcode": "GL20 8NG",
+      "location": "Maidstone",
+      "postcode": "ME15 9TN",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Thornhill (Dumfries and Galloway)",
-      "postcode": "DG3 5DT",
+      "location": "West Molesey",
+      "postcode": "KT10 0HU",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Tollesbury",
-      "postcode": "CM9 8HJ",
+      "location": "Beverley",
+      "postcode": "HU17 0DY",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Bristol",
-      "postcode": "BS13 9QY",
+      "location": "Hereford",
+      "postcode": "HR2 7LU",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Poole",
-      "postcode": "BH15 3QF",
+      "location": "Glasgow",
+      "postcode": "G41 4JH",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Birmingham",
-      "postcode": "B44 0PS",
+      "location": "Derby",
+      "postcode": "DE3 0FB",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Portgordon",
-      "postcode": "AB56 5QX",
+      "location": "Kirriemuir",
+      "postcode": "DD8 5NR",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Portlethen",
-      "postcode": "AB12 4TE",
+      "location": "Bury (Bury)",
+      "postcode": "BL9 6NW",
       "prize": 1000.0
     }
   ]
