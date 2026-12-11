@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-11T00:01:39.637673Z"
+    "revision": "2026-12-11T20:35:11.720614Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -142,18 +142,18 @@
     "postcode_lottery_prizes.csv": {
       "file": "postcode_lottery_prizes.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-10",
-      "rows": 6482,
-      "sha256": "09a3c1a28636469122a1a19765add05daf815d7b32f1bd302d9f1ce6fc081284",
-      "size_bytes": 183645
+      "latest_draw_date": "2026-12-11",
+      "rows": 6483,
+      "sha256": "2a9bb39fe5b8666f5aa73c610e508f11df034056800d27854cb5c2b4d49831bf",
+      "size_bytes": 183669
     },
     "postcode_lottery_results.csv": {
       "file": "postcode_lottery_results.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-10",
-      "rows": 65769,
-      "sha256": "9eb5b1b5d8029223e810f2065f9f68d199cbb883108bbb3ba189fffeb1c6bb05",
-      "size_bytes": 2962726
+      "latest_draw_date": "2026-12-11",
+      "rows": 65789,
+      "sha256": "3efc97bb804f7d4a90c704f5d47a3e28d8a817bb4dfe06ac3d661262a6f6c7c3",
+      "size_bytes": 2963613
     },
     "powerball_prizes.csv": {
       "file": "powerball_prizes.csv",
@@ -269,13 +269,13 @@
     },
     "postcode-lottery": {
       "display_name": "Postcode Lottery",
-      "expected_draw_date": "2026-12-10",
+      "expected_draw_date": "2026-12-11",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-10",
+      "latest_draw_date": "2026-12-11",
       "prizes": "current",
       "publication_due_utc": "2026-12-11T21:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "powerball": {
       "display_name": "Powerball",
@@ -308,7 +308,7 @@
       "status": "not_due"
     }
   },
-  "generated_utc": "2026-12-11T00:01:39.637673Z",
+  "generated_utc": "2026-12-11T20:35:11.720614Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
