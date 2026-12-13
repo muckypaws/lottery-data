@@ -1,131 +1,125 @@
 {
-  "draw_date": "2026-12-12",
-  "winner_count": 21,
+  "draw_date": "2026-12-13",
+  "winner_count": 20,
   "winners": [
     {
-      "category": "Millionaire Street",
-      "location": "Chippenham (Wiltshire)",
-      "postcode": "SN14 0TN",
-      "prize": 50000.0
-    },
-    {
       "category": "Daily",
-      "location": "Wolverhampton",
-      "postcode": "WV3 8BB",
+      "location": "Southampton",
+      "postcode": "SO19 9LT",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Burtonwood",
-      "postcode": "WA5 4JY",
+      "location": "Hazel Grove",
+      "postcode": "SK7 6BY",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Lewisham",
-      "postcode": "SE6 4FD",
+      "location": "Portsmouth",
+      "postcode": "PO3 6GQ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Worksop",
-      "postcode": "S81 7BL",
-      "prize": 1000.0
-    },
-    {
-      "category": "Daily",
-      "location": "Ashton-under-Lyne",
-      "postcode": "OL7 9TE",
+      "location": "Plymouth",
+      "postcode": "PL5 3UR",
       "prize": 1000.0
     },
     {
       "category": "Daily",
       "location": "Norwich",
-      "postcode": "NR3 3PR",
+      "postcode": "NR2 3EW",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Wylam",
-      "postcode": "NE41 8BE",
+      "location": "Abertillery",
+      "postcode": "NP13 2ED",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Washington",
-      "postcode": "NE37 1TE",
+      "location": "Bedford",
+      "postcode": "MK41 7PN",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "South Shields",
-      "postcode": "NE34 7AY",
+      "location": "Liverpool",
+      "postcode": "L1 4HF",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Conon Bridge",
-      "postcode": "IV7 8HP",
+      "location": "Darvel",
+      "postcode": "KA17 0BG",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Ipswich",
-      "postcode": "IP4 3AJ",
+      "location": "Alness",
+      "postcode": "IV17 0AD",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Fleet",
-      "postcode": "GU52 8LG",
+      "location": "Hornsea",
+      "postcode": "HU18 1HE",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Cardross",
-      "postcode": "G82 5DH",
+      "location": "Berkhamsted",
+      "postcode": "HP4 3DS",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Barnstaple",
-      "postcode": "EX31 3GL",
+      "location": "Windlesham",
+      "postcode": "GU20 6PJ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Scawthorpe and Cusworth",
-      "postcode": "DN5 8SG",
+      "location": "Falkirk",
+      "postcode": "FK2 7BU",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Northallerton",
-      "postcode": "DL6 2LB",
+      "location": "Callow Hill",
+      "postcode": "DY14 9HX",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Shiney Row and Penshaw",
-      "postcode": "DH4 7JB",
+      "location": "Burton upon Trent",
+      "postcode": "DE14 2NF",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Workington",
-      "postcode": "CA14 2NJ",
+      "location": "Congleton",
+      "postcode": "CW12 4ZA",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Brighton and Hove",
-      "postcode": "BN1 4AQ",
+      "location": "Ellesmere Port",
+      "postcode": "CH66 1LP",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Frome",
-      "postcode": "BA11 1GF",
+      "location": "Sutton-in-Craven",
+      "postcode": "BD20 7BT",
+      "prize": 1000.0
+    },
+    {
+      "category": "Daily",
+      "location": "Astwood Bank",
+      "postcode": "B96 6LY",
       "prize": 1000.0
     }
   ]
