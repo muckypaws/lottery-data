@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-14T22:04:09.841592Z"
+    "revision": "2026-12-15T00:02:11.633327Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -203,9 +203,9 @@
       "latest_draw": 2006,
       "latest_draw_date": "2026-12-11",
       "prizes": "current",
-      "publication_due_utc": "2026-12-11T23:15:00Z",
+      "publication_due_utc": "2026-12-15T23:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "euromillions-hotpicks": {
       "display_name": "EuroMillions HotPicks",
@@ -213,9 +213,9 @@
       "latest_draw": 2006,
       "latest_draw_date": "2026-12-11",
       "prizes": "current",
-      "publication_due_utc": "2026-12-11T23:15:00Z",
+      "publication_due_utc": "2026-12-15T23:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "irish-lotto": {
       "display_name": "Irish Lotto",
@@ -273,9 +273,9 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-14",
       "prizes": "current",
-      "publication_due_utc": "2026-12-14T21:15:00Z",
+      "publication_due_utc": "2026-12-15T21:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "powerball": {
       "display_name": "Powerball",
@@ -283,9 +283,9 @@
       "latest_draw": 62,
       "latest_draw_date": "2026-12-13",
       "prizes": "current",
-      "publication_due_utc": "2026-12-13T13:15:00Z",
+      "publication_due_utc": "2026-12-15T13:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "set-for-life": {
       "display_name": "Set For Life",
@@ -303,12 +303,12 @@
       "latest_draw": 4025,
       "latest_draw_date": "2026-12-12",
       "prizes": "not_applicable",
-      "publication_due_utc": "2026-12-12T22:15:00Z",
+      "publication_due_utc": "2026-12-15T22:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     }
   },
-  "generated_utc": "2026-12-14T22:04:09.841592Z",
+  "generated_utc": "2026-12-15T00:02:11.633327Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
