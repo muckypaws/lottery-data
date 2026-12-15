@@ -1,125 +1,125 @@
 {
-  "draw_date": "2026-12-14",
+  "draw_date": "2026-12-15",
   "winner_count": 20,
   "winners": [
     {
       "category": "Daily",
-      "location": "Great Malvern",
-      "postcode": "WR14 3FA",
+      "location": "Brae",
+      "postcode": "ZE2 9JJ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Camborne",
-      "postcode": "TR14 0AB",
+      "location": "Leek",
+      "postcode": "ST13 8YG",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Paignton",
-      "postcode": "TQ4 5JY",
+      "location": "Waterhouses",
+      "postcode": "ST10 3AH",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Seaham",
-      "postcode": "SR7 0AN",
+      "location": "Southend-on-Sea",
+      "postcode": "SS0 9QW",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Haywards Heath",
-      "postcode": "RH17 7QY",
+      "location": "Chalfont St Peter",
+      "postcode": "SL9 9TJ",
+      "prize": 1000.0
+    },
+    {
+      "category": "Daily",
+      "location": "South Hayling",
+      "postcode": "PO11 9QB",
+      "prize": 1000.0
+    },
+    {
+      "category": "Daily",
+      "location": "Downham Market",
+      "postcode": "PE38 9SE",
       "prize": 1000.0
     },
     {
       "category": "Daily",
       "location": "Northampton",
-      "postcode": "NN2 8BH",
+      "postcode": "NN5 4EB",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Nottingham",
-      "postcode": "NG5 5UZ",
+      "location": "Bishopbriggs",
+      "postcode": "G64 3HP",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Manchester",
-      "postcode": "M13 0QF",
+      "location": "Exeter",
+      "postcode": "EX2 6EX",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Bracebridge Heath",
-      "postcode": "LN4 2TD",
+      "location": "Stourport-on-Severn",
+      "postcode": "DY13 8ES",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Inbhir Nis",
-      "postcode": "IV2 4BH",
+      "location": "Grimsby",
+      "postcode": "DN32 0JY",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Brighouse",
-      "postcode": "HX3 8JP",
+      "location": "Castle Donington",
+      "postcode": "DE74 2PL",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "East Calder",
-      "postcode": "EH53 0LS",
+      "location": "Burton upon Trent",
+      "postcode": "DE14 2BD",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Finningley",
-      "postcode": "DN9 3AX",
+      "location": "Dundee",
+      "postcode": "DD2 1SG",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Dunscroft and Hatfield",
-      "postcode": "DN7 6BY",
+      "location": "Doddinghurst",
+      "postcode": "CM15 0RU",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Bawtry",
-      "postcode": "DN10 6HZ",
+      "location": "Broughton (Flintshire)",
+      "postcode": "CH4 0PG",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Forfar",
-      "postcode": "DD8 1HH",
+      "location": "Cambridge (Cambridge)",
+      "postcode": "CB5 8HW",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Broughty Ferry",
-      "postcode": "DD5 2JT",
+      "location": "Bournemouth",
+      "postcode": "BH11 8HD",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Royal Leamington Spa",
-      "postcode": "CV32 7LZ",
-      "prize": 1000.0
-    },
-    {
-      "category": "Daily",
-      "location": "Bolton (Bolton)",
-      "postcode": "BL3 6PW",
-      "prize": 1000.0
-    },
-    {
-      "category": "Daily",
-      "location": "Ellon",
-      "postcode": "AB41 9GX",
+      "location": "Shipley (Bradford)",
+      "postcode": "BD18 3PH",
       "prize": 1000.0
     }
   ]
