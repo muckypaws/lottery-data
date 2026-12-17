@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-16T22:05:25.467422Z"
+    "revision": "2026-12-17T08:44:51.373885Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -157,19 +157,19 @@
     },
     "powerball_prizes.csv": {
       "file": "powerball_prizes.csv",
-      "latest_draw": 63,
+      "latest_draw": 64,
       "latest_draw_date": null,
-      "rows": 63,
-      "sha256": "c0702bdb32a70c34b49e74753d0287f7e305afde15fb6d6bc5602468cf66f08d",
-      "size_bytes": 10172
+      "rows": 64,
+      "sha256": "23b195200797f69bae32dffe13845eb0570cc80024d33ccf08b319f3c40d1181",
+      "size_bytes": 10311
     },
     "powerball_results.csv": {
       "file": "powerball_results.csv",
-      "latest_draw": 63,
-      "latest_draw_date": "2026-12-15",
-      "rows": 63,
-      "sha256": "34d4940971f6482394b4a06b15be5a8f0f911964e19352dc2ed425df2ea4f532",
-      "size_bytes": 3591
+      "latest_draw": 64,
+      "latest_draw_date": "2026-12-17",
+      "rows": 64,
+      "sha256": "9aaf39b53e6ed62f1bb74c6e3b9d541cd589111dac5127a49633bb73e20f5ee7",
+      "size_bytes": 3647
     },
     "set_for_life_prizes.csv": {
       "file": "set_for_life_prizes.csv",
@@ -273,19 +273,19 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-16",
       "prizes": "current",
-      "publication_due_utc": "2026-12-16T21:15:00Z",
+      "publication_due_utc": "2026-12-17T21:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "powerball": {
       "display_name": "Powerball",
       "expected_draw_date": "2026-12-15",
-      "latest_draw": 63,
-      "latest_draw_date": "2026-12-15",
+      "latest_draw": 64,
+      "latest_draw_date": "2026-12-17",
       "prizes": "current",
-      "publication_due_utc": "2026-12-15T13:15:00Z",
+      "publication_due_utc": "2026-12-17T13:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "set-for-life": {
       "display_name": "Set For Life",
@@ -293,9 +293,9 @@
       "latest_draw": 809,
       "latest_draw_date": "2026-12-14",
       "prizes": "current",
-      "publication_due_utc": "2026-12-14T22:15:00Z",
+      "publication_due_utc": "2026-12-17T22:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "thunderball": {
       "display_name": "Thunderball",
@@ -308,7 +308,7 @@
       "status": "current"
     }
   },
-  "generated_utc": "2026-12-16T22:05:25.467422Z",
+  "generated_utc": "2026-12-17T08:44:51.373885Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
