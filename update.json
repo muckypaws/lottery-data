@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-19T20:35:46.531283Z"
+    "revision": "2026-12-19T22:07:50.666735Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -54,42 +54,42 @@
     "irish_lotto_plus1_prizes.csv": {
       "file": "irish_lotto_plus1_prizes.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-16",
-      "rows": 2747,
-      "sha256": "9bdd479123a12d1a235a3495abf21fb8d507bdde6e275cb1710f82c299af6c73",
-      "size_bytes": 215575
+      "latest_draw_date": "2026-12-19",
+      "rows": 2748,
+      "sha256": "e9f2f17add4583ba7065a2952a673d1a18ac11fc4882e7b80b08f73a31045625",
+      "size_bytes": 215682
     },
     "irish_lotto_plus1_results.csv": {
       "file": "irish_lotto_plus1_results.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-16",
-      "rows": 2747,
-      "sha256": "78964a30c316d4c8e18559ae4121806191cacd435adbbc55e21b0e2dafe0871f",
-      "size_bytes": 127153
+      "latest_draw_date": "2026-12-19",
+      "rows": 2748,
+      "sha256": "43802bea71cd51b2acb5e81bd7521e93b4856aa1be9d1e7b41753046f719f7dd",
+      "size_bytes": 127198
     },
     "irish_lotto_plus2_prizes.csv": {
       "file": "irish_lotto_plus2_prizes.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-16",
-      "rows": 2554,
-      "sha256": "85037a16b8f7d05c59ece10b4c0a22ec363b86614834198d6f498b7a5afdb21c",
-      "size_bytes": 200106
+      "latest_draw_date": "2026-12-19",
+      "rows": 2555,
+      "sha256": "d338f24b504780e7c6de2a97e103c240d0705032b1b9bfd6266e0a5422215c63",
+      "size_bytes": 200216
     },
     "irish_lotto_plus2_results.csv": {
       "file": "irish_lotto_plus2_results.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-16",
-      "rows": 2554,
-      "sha256": "061bdd634e857d331df1d3fc0c7ba8b27ba027cc83c070f8e18e5b261a278ed9",
-      "size_bytes": 118294
+      "latest_draw_date": "2026-12-19",
+      "rows": 2555,
+      "sha256": "24bb844d59d4d5450a883b419209197373775b50a4782061ad027f7e43d90033",
+      "size_bytes": 118338
     },
     "irish_lotto_prizes.csv": {
       "file": "irish_lotto_prizes.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-16",
-      "rows": 3940,
-      "sha256": "0b02a4a6c6db0c4dd7dbe7fee63469a0cafb1fd84f27fee69f73905a45ab126e",
-      "size_bytes": 304565
+      "latest_draw_date": "2026-12-19",
+      "rows": 3941,
+      "sha256": "9291844cc935247db327afba29ed2a9386f7ed511a0c04481f7e31c1d6a21016",
+      "size_bytes": 304679
     },
     "irish_lotto_raffles.csv": {
       "file": "irish_lotto_raffles.csv",
@@ -102,42 +102,42 @@
     "irish_lotto_results.csv": {
       "file": "irish_lotto_results.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-16",
-      "rows": 3940,
-      "sha256": "47b461a80ce4633d507651a2999fa3c52b7bd620b50dcf8ef4486307c8fea3fb",
-      "size_bytes": 224107
+      "latest_draw_date": "2026-12-19",
+      "rows": 3941,
+      "sha256": "1f5753190a4fddcb2f33281280162e59a6de1fd64892e57834473716ea1cac1f",
+      "size_bytes": 224166
     },
     "lotto_hotpicks_prizes.csv": {
       "file": "lotto_hotpicks_prizes.csv",
-      "latest_draw": 3233,
+      "latest_draw": 3234,
       "latest_draw_date": null,
-      "rows": 3288,
-      "sha256": "4b205f6d0626a42671103b06a67fe8f84bbe7c493024b9f78af3877f77f34d7c",
-      "size_bytes": 71393
+      "rows": 3290,
+      "sha256": "98a6de8e874db6aeb7ba20d47ad420c72de2ba9c83f889cf10e98372812e08ac",
+      "size_bytes": 71521
     },
     "lotto_hotpicks_results.csv": {
       "file": "lotto_hotpicks_results.csv",
-      "latest_draw": 3233,
-      "latest_draw_date": "2026-12-16",
-      "rows": 3288,
-      "sha256": "9e2cbb4dc4861fa4339baeb7a508a7630884642a42d2c6a0a6acee279b26f28d",
-      "size_bytes": 133650
+      "latest_draw": 3234,
+      "latest_draw_date": "2026-12-19",
+      "rows": 3290,
+      "sha256": "24b3a55b98af64cc1ec805bead7e0f9b4c3cd7fe687e1302d61e4e48ec17d8f8",
+      "size_bytes": 133743
     },
     "lotto_prizes.csv": {
       "file": "lotto_prizes.csv",
-      "latest_draw": 3233,
+      "latest_draw": 3234,
       "latest_draw_date": null,
-      "rows": 3288,
-      "sha256": "f455b6a099a4872f3126a4eb1943e3cf96a1954e7d2c93470dd5c35cd17baabd",
-      "size_bytes": 124727
+      "rows": 3290,
+      "sha256": "2337bcfb06b60ec3aa737664906cfe81db69cd98975c7fd50de1eff7bb2b9564",
+      "size_bytes": 124807
     },
     "lotto_results.csv": {
       "file": "lotto_results.csv",
-      "latest_draw": 3233,
-      "latest_draw_date": "2026-12-16",
-      "rows": 3288,
-      "sha256": "5940a30385486af7b61495fb72f696c5f449cd53fe7c11400e7bee2a2635132d",
-      "size_bytes": 202899
+      "latest_draw": 3234,
+      "latest_draw_date": "2026-12-19",
+      "rows": 3290,
+      "sha256": "8e2f3bc49c6610b680f2953eca494843abca1b2719e818970cf14aae983f290a",
+      "size_bytes": 203027
     },
     "postcode_lottery_prizes.csv": {
       "file": "postcode_lottery_prizes.csv",
@@ -219,53 +219,53 @@
     },
     "irish-lotto": {
       "display_name": "Irish Lotto",
-      "expected_draw_date": "2026-12-16",
+      "expected_draw_date": "2026-12-19",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-16",
+      "latest_draw_date": "2026-12-19",
       "prizes": "current",
       "publication_due_utc": "2026-12-19T22:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "irish-lotto-plus1": {
       "display_name": "Irish Lotto Plus 1",
-      "expected_draw_date": "2026-12-16",
+      "expected_draw_date": "2026-12-19",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-16",
+      "latest_draw_date": "2026-12-19",
       "prizes": "current",
       "publication_due_utc": "2026-12-19T22:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "irish-lotto-plus2": {
       "display_name": "Irish Lotto Plus 2",
-      "expected_draw_date": "2026-12-16",
+      "expected_draw_date": "2026-12-19",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-16",
+      "latest_draw_date": "2026-12-19",
       "prizes": "current",
       "publication_due_utc": "2026-12-19T22:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "lotto": {
       "display_name": "Lotto",
-      "expected_draw_date": "2026-12-16",
-      "latest_draw": 3233,
-      "latest_draw_date": "2026-12-16",
+      "expected_draw_date": "2026-12-19",
+      "latest_draw": 3234,
+      "latest_draw_date": "2026-12-19",
       "prizes": "current",
       "publication_due_utc": "2026-12-19T22:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "lotto-hotpicks": {
       "display_name": "Lotto HotPicks",
-      "expected_draw_date": "2026-12-16",
-      "latest_draw": 3233,
-      "latest_draw_date": "2026-12-16",
+      "expected_draw_date": "2026-12-19",
+      "latest_draw": 3234,
+      "latest_draw_date": "2026-12-19",
       "prizes": "current",
       "publication_due_utc": "2026-12-19T22:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "postcode-lottery": {
       "display_name": "Postcode Lottery",
@@ -299,16 +299,16 @@
     },
     "thunderball": {
       "display_name": "Thunderball",
-      "expected_draw_date": "2026-12-18",
+      "expected_draw_date": "2026-12-19",
       "latest_draw": 4029,
       "latest_draw_date": "2026-12-19",
       "prizes": "not_applicable",
       "publication_due_utc": "2026-12-19T22:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     }
   },
-  "generated_utc": "2026-12-19T20:35:46.531283Z",
+  "generated_utc": "2026-12-19T22:07:50.666735Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
