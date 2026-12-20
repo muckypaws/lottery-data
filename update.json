@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-20T00:02:13.581437Z"
+    "revision": "2026-12-20T08:33:19.060637Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -157,19 +157,19 @@
     },
     "powerball_prizes.csv": {
       "file": "powerball_prizes.csv",
-      "latest_draw": 64,
+      "latest_draw": 65,
       "latest_draw_date": null,
-      "rows": 64,
-      "sha256": "23b195200797f69bae32dffe13845eb0570cc80024d33ccf08b319f3c40d1181",
-      "size_bytes": 10311
+      "rows": 65,
+      "sha256": "4122333b3ca70fbf419cdb7d9ecdf7255f54e42b23036424ec5cf005db50b3f7",
+      "size_bytes": 10460
     },
     "powerball_results.csv": {
       "file": "powerball_results.csv",
-      "latest_draw": 64,
-      "latest_draw_date": "2026-12-17",
-      "rows": 64,
-      "sha256": "9aaf39b53e6ed62f1bb74c6e3b9d541cd589111dac5127a49633bb73e20f5ee7",
-      "size_bytes": 3647
+      "latest_draw": 65,
+      "latest_draw_date": "2026-12-20",
+      "rows": 65,
+      "sha256": "3825ea841bc13946770fc5efc71235fb55adc73ff2b2c11db6a493d666efdb9f",
+      "size_bytes": 3703
     },
     "set_for_life_prizes.csv": {
       "file": "set_for_life_prizes.csv",
@@ -280,8 +280,8 @@
     "powerball": {
       "display_name": "Powerball",
       "expected_draw_date": "2026-12-17",
-      "latest_draw": 64,
-      "latest_draw_date": "2026-12-17",
+      "latest_draw": 65,
+      "latest_draw_date": "2026-12-20",
       "prizes": "current",
       "publication_due_utc": "2026-12-20T13:15:00Z",
       "results": "current",
@@ -308,7 +308,7 @@
       "status": "current"
     }
   },
-  "generated_utc": "2026-12-20T00:02:13.581437Z",
+  "generated_utc": "2026-12-20T08:33:19.060637Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
