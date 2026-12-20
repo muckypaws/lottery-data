@@ -1,131 +1,125 @@
 {
-  "draw_date": "2026-12-19",
-  "winner_count": 21,
+  "draw_date": "2026-12-20",
+  "winner_count": 20,
   "winners": [
     {
-      "category": "Millionaire Street",
-      "location": "Needingworth",
-      "postcode": "PE27 4SP",
-      "prize": 200000.0
-    },
-    {
       "category": "Daily",
-      "location": "Abbots Langley and Kings Langley",
-      "postcode": "WD4 8EG",
+      "location": "Whitby",
+      "postcode": "YO22 4ER",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Ingleby Barwick",
-      "postcode": "TS17 5BS",
+      "location": "Hammersmith and Fulham",
+      "postcode": "W12 9DT",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Swindon (Swindon)",
-      "postcode": "SN1 7FJ",
+      "location": "Stoke-on-Trent",
+      "postcode": "ST4 8WT",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Chesterfield",
-      "postcode": "S41 0TF",
+      "location": "Stoke-on-Trent",
+      "postcode": "ST4 5BY",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Denmead",
-      "postcode": "PO7 6SZ",
+      "location": "Uttoxeter",
+      "postcode": "ST14 7AT",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Whitley Bay",
-      "postcode": "NE25 9UY",
+      "location": "Upper Tean",
+      "postcode": "ST10 4JR",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "St Asaph",
-      "postcode": "LL17 0NT",
+      "location": "Romsey",
+      "postcode": "SO51 7LR",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Liverpool",
-      "postcode": "L5 6PL",
+      "location": "Carmarthen",
+      "postcode": "SA31 3SD",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Wick (Highland)",
-      "postcode": "KW1 5TR",
+      "location": "Havering",
+      "postcode": "RM3 8QT",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Tain",
-      "postcode": "IV19 1LB",
+      "location": "Long Hanborough",
+      "postcode": "OX29 8BD",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Rendlesham",
-      "postcode": "IP12 2TF",
+      "location": "Newcastle upon Tyne",
+      "postcode": "NE15 8TY",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Halifax",
-      "postcode": "HX2 7RP",
+      "location": "Maidstone",
+      "postcode": "ME15 7LQ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Edinburgh",
-      "postcode": "EH9 1SE",
+      "location": "Nefyn",
+      "postcode": "LL53 6RD",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Edinburgh",
-      "postcode": "EH17 8ZT",
+      "location": "Abergele",
+      "postcode": "LL22 7HL",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Arbroath",
-      "postcode": "DD11 4SR",
+      "location": "Lutterworth",
+      "postcode": "LE17 4QB",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Bexley",
-      "postcode": "DA16 1NU",
+      "location": "Harrow",
+      "postcode": "HA3 5PL",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Colchester",
-      "postcode": "CO2 8BN",
+      "location": "Glasgow",
+      "postcode": "G15 6EG",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Weston-super-Mare",
-      "postcode": "BS24 8EX",
+      "location": "Birkenhead",
+      "postcode": "CH43 0TL",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Frome",
-      "postcode": "BA11 1LF",
+      "location": "Cardiff",
+      "postcode": "CF5 2HU",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Cuminestown",
-      "postcode": "AB53 5UL",
+      "location": "Shoreham-by-Sea",
+      "postcode": "BN43 5NH",
       "prize": 1000.0
     }
   ]
