@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-21T00:02:21.943887Z"
+    "revision": "2026-12-21T20:33:33.641996Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -142,18 +142,18 @@
     "postcode_lottery_prizes.csv": {
       "file": "postcode_lottery_prizes.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-20",
-      "rows": 6494,
-      "sha256": "e9eac4a7470bad58759368a14b7fe221b26e46854677b428d8f81c2d3f741ce6",
-      "size_bytes": 183962
+      "latest_draw_date": "2026-12-21",
+      "rows": 6495,
+      "sha256": "f5726e960c5dd38b5b6d3ad7fce4cea8b5bdab96da77cd48d8261a826ff471b0",
+      "size_bytes": 183986
     },
     "postcode_lottery_results.csv": {
       "file": "postcode_lottery_results.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-20",
-      "rows": 65971,
-      "sha256": "915a583b1a6578a337c966f7a9093ac4955c14902f6b20a7921192950528ea13",
-      "size_bytes": 2972098
+      "latest_draw_date": "2026-12-21",
+      "rows": 65991,
+      "sha256": "c1eef225df1c31f54eaae5f8ec9cd17ca9a3ef9276a7a21307128ce2a460e91a",
+      "size_bytes": 2973002
     },
     "powerball_prizes.csv": {
       "file": "powerball_prizes.csv",
@@ -173,19 +173,19 @@
     },
     "set_for_life_prizes.csv": {
       "file": "set_for_life_prizes.csv",
-      "latest_draw": 810,
+      "latest_draw": 811,
       "latest_draw_date": null,
-      "rows": 810,
-      "sha256": "69a3d2db490b0a3fa2d8cfcc9b237fcd50530bc60efae4e55612927ee22e25e4",
-      "size_bytes": 95511
+      "rows": 811,
+      "sha256": "4eb261336056970859fa32cbc99ab4b986ddc33856e8c0a15a78b713a19d13a0",
+      "size_bytes": 95623
     },
     "set_for_life_results.csv": {
       "file": "set_for_life_results.csv",
-      "latest_draw": 810,
-      "latest_draw_date": "2026-12-17",
-      "rows": 810,
-      "sha256": "dd43821ef1f0074c81123514bfecd59e695fa0db4f34ca6dc66e9db63f9929a8",
-      "size_bytes": 50744
+      "latest_draw": 811,
+      "latest_draw_date": "2026-12-21",
+      "rows": 811,
+      "sha256": "dfe52c94f884f864ab1a5724340582268da47dee87c94d29881b49708245ac17",
+      "size_bytes": 50805
     },
     "thunderball_results.csv": {
       "file": "thunderball_results.csv",
@@ -269,13 +269,13 @@
     },
     "postcode-lottery": {
       "display_name": "Postcode Lottery",
-      "expected_draw_date": "2026-12-20",
+      "expected_draw_date": "2026-12-21",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-20",
+      "latest_draw_date": "2026-12-21",
       "prizes": "current",
       "publication_due_utc": "2026-12-21T21:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "powerball": {
       "display_name": "Powerball",
@@ -290,8 +290,8 @@
     "set-for-life": {
       "display_name": "Set For Life",
       "expected_draw_date": "2026-12-17",
-      "latest_draw": 810,
-      "latest_draw_date": "2026-12-17",
+      "latest_draw": 811,
+      "latest_draw_date": "2026-12-21",
       "prizes": "current",
       "publication_due_utc": "2026-12-21T22:15:00Z",
       "results": "current",
@@ -308,7 +308,7 @@
       "status": "current"
     }
   },
-  "generated_utc": "2026-12-21T00:02:21.943887Z",
+  "generated_utc": "2026-12-21T20:33:33.641996Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,

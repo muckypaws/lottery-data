@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-20T22:02:20.539192Z",
-  "latest_draw_date": "2026-12-20",
+  "generated_utc": "2026-12-21T20:33:23.559675Z",
+  "latest_draw_date": "2026-12-21",
   "note": "Historical winning postcode frequency is not a measure of winning odds; ticket participation by postcode is not represented in this dataset.",
   "postcodes": [
     {
@@ -56173,6 +56173,26 @@
         {
           "category": "Daily",
           "date": "2021-09-09",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 51.000328,
+      "location": "Yeovil",
+      "longitude": -2.684097,
+      "postcode": "BA22 8NL",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
           "prize": 1000.0
         }
       ]
@@ -209225,6 +209245,26 @@
       "categories": [
         "Daily"
       ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 51.880133,
+      "location": "Braintree",
+      "longitude": 0.560703,
+      "postcode": "CM7 9ER",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
       "first_win": "2022-09-05",
       "latest_win": "2022-09-05",
       "latitude": 51.881156,
@@ -261100,6 +261140,26 @@
       "categories": [
         "Daily"
       ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 53.196746,
+      "location": "Tarporley",
+      "longitude": -2.610677,
+      "postcode": "CW6 9GQ",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
       "first_win": "2024-12-13",
       "latest_win": "2024-12-13",
       "latitude": 53.149351,
@@ -262137,6 +262197,26 @@
         {
           "category": "Daily",
           "date": "2022-09-18",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 53.190607,
+      "location": "Winsford",
+      "longitude": -2.492234,
+      "postcode": "CW7 3NQ",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
           "prize": 1000.0
         }
       ]
@@ -387566,6 +387646,26 @@
       "categories": [
         "Daily"
       ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 50.800739,
+      "location": "Bow",
+      "longitude": -3.820432,
+      "postcode": "EX17 6ES",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
       "first_win": "2022-01-30",
       "latest_win": "2022-01-30",
       "latitude": 50.800869,
@@ -414566,6 +414666,26 @@
       "categories": [
         "Daily"
       ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 55.879635,
+      "location": "Glasgow",
+      "longitude": -4.309163,
+      "postcode": "G12 9UD",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
       "first_win": "2020-06-30",
       "latest_win": "2020-06-30",
       "latitude": 55.893645,
@@ -415608,6 +415728,26 @@
         {
           "category": "Daily",
           "date": "2021-09-06",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 55.883124,
+      "location": "Glasgow",
+      "longitude": -4.360682,
+      "postcode": "G14 9TG",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
           "prize": 1000.0
         }
       ]
@@ -418432,14 +418572,19 @@
         "Daily"
       ],
       "first_win": "2019-04-11",
-      "latest_win": "2019-04-11",
+      "latest_win": "2026-12-21",
       "latitude": 55.845156,
       "location": "Glasgow",
       "longitude": -4.187424,
       "postcode": "G32 8TN",
-      "total_known_prize": 1000,
-      "win_count": 1,
+      "total_known_prize": 2000,
+      "win_count": 2,
       "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
+        },
         {
           "category": "Daily",
           "date": "2019-04-11",
@@ -466787,6 +466932,26 @@
         {
           "category": "Daily",
           "date": "2018-10-31",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 51.230247,
+      "location": "Weybourne (Waverley)",
+      "longitude": -0.791715,
+      "postcode": "GU9 0NP",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
           "prize": 1000.0
         }
       ]
@@ -531365,6 +531530,26 @@
       "categories": [
         "Daily"
       ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 57.979894,
+      "location": "Luirg",
+      "longitude": -4.570905,
+      "postcode": "IV27 4BD",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
       "first_win": "2020-02-12",
       "latest_win": "2020-02-12",
       "latitude": 58.024668,
@@ -575815,6 +576000,26 @@
     },
     {
       "categories": [
+        "Daily"
+      ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 53.543048,
+      "location": "Ormskirk",
+      "longitude": -2.900611,
+      "postcode": "L39 6TH",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
         "Street Prize"
       ],
       "first_win": "2022-08-27",
@@ -612525,6 +612730,26 @@
       "categories": [
         "Daily"
       ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 53.3167,
+      "location": "Rhyl",
+      "longitude": -3.479964,
+      "postcode": "LL18 2PG",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
       "first_win": "2025-06-13",
       "latest_win": "2025-06-13",
       "latitude": 53.312367,
@@ -647171,6 +647396,26 @@
         {
           "category": "Daily",
           "date": "2022-02-20",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 53.848023,
+      "location": "Leeds",
+      "longitude": -1.517934,
+      "postcode": "LS8 2BQ",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
           "prize": 1000.0
         }
       ]
@@ -807059,6 +807304,26 @@
       "categories": [
         "Daily"
       ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 52.936304,
+      "location": "Cromer",
+      "longitude": 1.247616,
+      "postcode": "NR27 9QL",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
       "first_win": "2023-04-26",
       "latest_win": "2023-04-26",
       "latitude": 52.933247,
@@ -842268,14 +842533,19 @@
         "Daily"
       ],
       "first_win": "2022-08-24",
-      "latest_win": "2022-08-24",
+      "latest_win": "2026-12-21",
       "latitude": 51.859893,
-      "location": "Chipping Norton",
+      "location": "Milton-under-Wychwood and Shipton-under-Wychwood",
       "longitude": -1.61566,
       "postcode": "OX7 6EP",
-      "total_known_prize": 1000,
-      "win_count": 1,
+      "total_known_prize": 2000,
+      "win_count": 2,
       "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
+        },
         {
           "category": "Daily",
           "date": "2022-08-24",
@@ -908628,6 +908898,26 @@
         {
           "category": "Daily",
           "date": "2020-06-01",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 50.881674,
+      "location": "Waterlooville",
+      "longitude": -1.03037,
+      "postcode": "PO7 7WB",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
           "prize": 1000.0
         }
       ]
@@ -1147711,6 +1148001,26 @@
       "categories": [
         "Daily"
       ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 55.644898,
+      "location": "Gordon",
+      "longitude": -2.560672,
+      "postcode": "TD3 6LG",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
       "first_win": "2025-08-10",
       "latest_win": "2025-08-10",
       "latitude": 55.728442,
@@ -1222768,6 +1223078,26 @@
       "categories": [
         "Daily"
       ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 53.401982,
+      "location": "Altrincham",
+      "longitude": -2.323121,
+      "postcode": "WA15 6EA",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
       "first_win": "2019-09-27",
       "latest_win": "2019-09-27",
       "latitude": 53.394029,
@@ -1261441,6 +1261771,26 @@
       "categories": [
         "Daily"
       ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 52.578306,
+      "location": "Walsall",
+      "longitude": -1.973197,
+      "postcode": "WS1 3AS",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
       "first_win": "2019-01-25",
       "latest_win": "2019-01-25",
       "latitude": 52.576437,
@@ -1268809,6 +1269159,26 @@
           "category": "Street Prize",
           "date": "2014-01-25",
           "prize": 25000.0
+        }
+      ]
+    },
+    {
+      "categories": [
+        "Daily"
+      ],
+      "first_win": "2026-12-21",
+      "latest_win": "2026-12-21",
+      "latitude": 52.645159,
+      "location": "Brownhills",
+      "longitude": -1.921708,
+      "postcode": "WS8 6BL",
+      "total_known_prize": 1000,
+      "win_count": 1,
+      "wins": [
+        {
+          "category": "Daily",
+          "date": "2026-12-21",
+          "prize": 1000.0
         }
       ]
     },
