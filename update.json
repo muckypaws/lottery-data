@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-24T20:33:08.036378Z"
+    "revision": "2026-12-24T22:02:43.033541Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -289,13 +289,13 @@
     },
     "set-for-life": {
       "display_name": "Set For Life",
-      "expected_draw_date": "2026-12-21",
+      "expected_draw_date": "2026-12-24",
       "latest_draw": 812,
       "latest_draw_date": "2026-12-24",
       "prizes": "current",
       "publication_due_utc": "2026-12-24T22:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "thunderball": {
       "display_name": "Thunderball",
@@ -308,7 +308,7 @@
       "status": "current"
     }
   },
-  "generated_utc": "2026-12-24T20:33:08.036378Z",
+  "generated_utc": "2026-12-24T22:02:43.033541Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
