@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-26T22:07:37.870910Z"
+    "revision": "2026-12-27T00:01:47.733947Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -273,9 +273,9 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-26",
       "prizes": "current",
-      "publication_due_utc": "2026-12-26T21:15:00Z",
+      "publication_due_utc": "2026-12-27T21:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "powerball": {
       "display_name": "Powerball",
@@ -283,9 +283,9 @@
       "latest_draw": 67,
       "latest_draw_date": "2026-12-24",
       "prizes": "current",
-      "publication_due_utc": "2026-12-24T13:15:00Z",
+      "publication_due_utc": "2026-12-27T13:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "set-for-life": {
       "display_name": "Set For Life",
@@ -308,7 +308,7 @@
       "status": "current"
     }
   },
-  "generated_utc": "2026-12-26T22:07:37.870910Z",
+  "generated_utc": "2026-12-27T00:01:47.733947Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
