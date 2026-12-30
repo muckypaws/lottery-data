@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-30T00:01:40.573111Z"
+    "revision": "2026-12-30T20:35:56.709482Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -109,19 +109,19 @@
     },
     "lotto_hotpicks_prizes.csv": {
       "file": "lotto_hotpicks_prizes.csv",
-      "latest_draw": 3236,
+      "latest_draw": 3237,
       "latest_draw_date": null,
-      "rows": 3294,
-      "sha256": "cc670632c7b8ee87df339fbbaabe7e554bc0b9ce11db6d07bee48cd8f893581c",
-      "size_bytes": 71789
+      "rows": 3296,
+      "sha256": "2c839d71e35781cfe92287f2967cc825c81c7503014dbc93fd02cf0ab4982d46",
+      "size_bytes": 71919
     },
     "lotto_hotpicks_results.csv": {
       "file": "lotto_hotpicks_results.csv",
-      "latest_draw": 3236,
-      "latest_draw_date": "2026-12-26",
-      "rows": 3294,
-      "sha256": "8e8671704519f98faddd640c16737dc7988a0af2a97be73533b1555b4e329637",
-      "size_bytes": 133932
+      "latest_draw": 3237,
+      "latest_draw_date": "2026-12-30",
+      "rows": 3296,
+      "sha256": "d7dd0f33b5d7b744869537fb5c0eba135f9f92718ca454fc02f2c080f4d718dd",
+      "size_bytes": 134026
     },
     "lotto_prizes.csv": {
       "file": "lotto_prizes.csv",
@@ -142,18 +142,18 @@
     "postcode_lottery_prizes.csv": {
       "file": "postcode_lottery_prizes.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-29",
-      "rows": 6504,
-      "sha256": "a83d49b2b5d9888b20519f0eaf7a225304f3c65300b33df370ff1c76b20cf506",
-      "size_bytes": 184217
+      "latest_draw_date": "2026-12-30",
+      "rows": 6505,
+      "sha256": "8e07f29eb8d119c19812f90cf2d1cdec5683a94591ee62b025cede76c7bca6e6",
+      "size_bytes": 184241
     },
     "postcode_lottery_results.csv": {
       "file": "postcode_lottery_results.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-29",
-      "rows": 66152,
-      "sha256": "d4d34a6b4d03e2c24eb9b0ea9f53dede713063153cc9e7c447562268d587d3df",
-      "size_bytes": 2980331
+      "latest_draw_date": "2026-12-30",
+      "rows": 66172,
+      "sha256": "436caac06b8eba41000ae0336d20fb3c65911c5f39f71b9f8805143e83a18f37",
+      "size_bytes": 2981265
     },
     "powerball_prizes.csv": {
       "file": "powerball_prizes.csv",
@@ -189,11 +189,11 @@
     },
     "thunderball_results.csv": {
       "file": "thunderball_results.csv",
-      "latest_draw": 4034,
-      "latest_draw_date": "2026-12-29",
-      "rows": 4034,
-      "sha256": "9d6c4cadaeae73ccd8e8eabaed6b3a325f1375469715a68325885e5bf70445ff",
-      "size_bytes": 251650
+      "latest_draw": 4035,
+      "latest_draw_date": "2026-12-30",
+      "rows": 4035,
+      "sha256": "292a4301c27305039122d7783deec7932c1716835c6722fcfc3e23d240d57393",
+      "size_bytes": 251711
     }
   },
   "games": {
@@ -260,8 +260,8 @@
     "lotto-hotpicks": {
       "display_name": "Lotto HotPicks",
       "expected_draw_date": "2026-12-26",
-      "latest_draw": 3236,
-      "latest_draw_date": "2026-12-26",
+      "latest_draw": 3237,
+      "latest_draw_date": "2026-12-30",
       "prizes": "current",
       "publication_due_utc": "2026-12-30T22:15:00Z",
       "results": "current",
@@ -269,13 +269,13 @@
     },
     "postcode-lottery": {
       "display_name": "Postcode Lottery",
-      "expected_draw_date": "2026-12-29",
+      "expected_draw_date": "2026-12-30",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-29",
+      "latest_draw_date": "2026-12-30",
       "prizes": "current",
       "publication_due_utc": "2026-12-30T21:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "powerball": {
       "display_name": "Powerball",
@@ -300,15 +300,15 @@
     "thunderball": {
       "display_name": "Thunderball",
       "expected_draw_date": "2026-12-29",
-      "latest_draw": 4034,
-      "latest_draw_date": "2026-12-29",
+      "latest_draw": 4035,
+      "latest_draw_date": "2026-12-30",
       "prizes": "not_applicable",
       "publication_due_utc": "2026-12-30T22:15:00Z",
       "results": "current",
       "status": "not_due"
     }
   },
-  "generated_utc": "2026-12-30T00:01:40.573111Z",
+  "generated_utc": "2026-12-30T20:35:56.709482Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,

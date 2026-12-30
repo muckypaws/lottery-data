@@ -1,125 +1,125 @@
 {
-  "draw_date": "2026-12-29",
+  "draw_date": "2026-12-30",
   "winner_count": 20,
   "winners": [
     {
       "category": "Daily",
-      "location": "Willenhall",
-      "postcode": "WV12 4BJ",
+      "location": "Inkberrow",
+      "postcode": "WR7 4AR",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Leigh (Wigan)",
-      "postcode": "WN7 5LN",
+      "location": "St Helens (St. Helens)",
+      "postcode": "WA11 9LL",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Chorleywood",
-      "postcode": "WD3 5RT",
+      "location": "Blackhall Colliery",
+      "postcode": "TS27 4NF",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Hounslow",
-      "postcode": "TW14 8SF",
+      "location": "Cranbrook (Tunbridge Wells)",
+      "postcode": "TN17 2RL",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Market Lavington",
-      "postcode": "SN10 4HX",
+      "location": "Stoke-on-Trent",
+      "postcode": "ST3 5NF",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Thatcham",
-      "postcode": "RG19 4LH",
+      "location": "Swindon (Swindon)",
+      "postcode": "SN1 7AZ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Wittering",
-      "postcode": "PE8 6RY",
+      "location": "Hunston",
+      "postcode": "PO20 1PE",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Leeds",
-      "postcode": "LS13 1LQ",
+      "location": "Hexham",
+      "postcode": "NE48 4BH",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Frampton on Severn",
-      "postcode": "GL2 7EA",
+      "location": "Hackney",
+      "postcode": "N16 8RA",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Blackpool",
-      "postcode": "FY5 1EE",
+      "location": "Leicester",
+      "postcode": "LE3 9TF",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Blackpool",
-      "postcode": "FY2 9HD",
+      "location": "Hinckley",
+      "postcode": "LE10 2NQ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Seaton (East Devon)",
-      "postcode": "EX12 2JS",
+      "location": "Aylesbury",
+      "postcode": "HP21 7AG",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Goole",
-      "postcode": "DN14 6EN",
+      "location": "Edinburgh",
+      "postcode": "EH4 5LL",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Coventry",
-      "postcode": "CV1 4JX",
+      "location": "Wolston",
+      "postcode": "CV8 3JB",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Braintree",
-      "postcode": "CM7 5YR",
+      "location": "Brighton and Hove",
+      "postcode": "BN41 2GJ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Bristol",
-      "postcode": "BS3 3EP",
+      "location": "Verwood",
+      "postcode": "BH31 6JH",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Bristol",
-      "postcode": "BS3 3DG",
+      "location": "Swanage",
+      "postcode": "BH19 1AZ",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Worthing",
-      "postcode": "BN11 2SN",
+      "location": "Padiham",
+      "postcode": "BB12 8AF",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Bolton (Bolton)",
-      "postcode": "BL1 2AE",
+      "location": "Yeovil",
+      "postcode": "BA21 4LW",
       "prize": 1000.0
     },
     {
       "category": "Daily",
-      "location": "Birmingham",
-      "postcode": "B29 4EF",
+      "location": "Aberdeen",
+      "postcode": "AB16 5XR",
       "prize": 1000.0
     }
   ]
