@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-31T11:57:35.820154Z"
+    "revision": "2026-12-31T12:38:54.036322Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -88,8 +88,8 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
       "rows": 3946,
-      "sha256": "8c70c4b076add964cc0e26692fc56d05ffe8933ffce397fdb4cedf0e5684ca36",
-      "size_bytes": 307821
+      "sha256": "54dbc616258ed8cc8b38310b9522565bc2e4191d18e34260636deb9a160a8ae2",
+      "size_bytes": 307913
     },
     "irish_lotto_raffles.csv": {
       "file": "irish_lotto_raffles.csv",
@@ -104,8 +104,8 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
       "rows": 3946,
-      "sha256": "d1d795bf8ce618b7da5a3051ee9d480126dd072a25cbfae35a608b338ea4b5aa",
-      "size_bytes": 227405
+      "sha256": "43a4bab97685f3b91661f2642998ceb6843641d985b7a8d58956773068089502",
+      "size_bytes": 227416
     },
     "lotto_hotpicks_prizes.csv": {
       "file": "lotto_hotpicks_prizes.csv",
@@ -279,13 +279,13 @@
     },
     "powerball": {
       "display_name": "Powerball",
-      "expected_draw_date": "2026-12-29",
+      "expected_draw_date": "2026-12-31",
       "latest_draw": 70,
       "latest_draw_date": "2026-12-31",
       "prizes": "current",
       "publication_due_utc": "2026-12-31T13:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "set-for-life": {
       "display_name": "Set For Life",
@@ -308,7 +308,7 @@
       "status": "current"
     }
   },
-  "generated_utc": "2026-12-31T11:57:35.820154Z",
+  "generated_utc": "2026-12-31T12:38:54.036322Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
