@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-31T00:01:40.088553Z"
+    "revision": "2026-12-31T06:55:07.646602Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -24,8 +24,8 @@
       "latest_draw": 2011,
       "latest_draw_date": null,
       "rows": 2011,
-      "sha256": "d168f03767c61f320c38da1138e5ea65b396b152fb9b7c7e0787e06fd3d3db22",
-      "size_bytes": 166158
+      "sha256": "37923460c51dec387103dbd5a4193d1c6e855addf10db3f2591dc521c3b15522",
+      "size_bytes": 164393
     },
     "euromillions_raffles.csv": {
       "file": "euromillions_raffles.csv",
@@ -40,7 +40,7 @@
       "latest_draw": 2011,
       "latest_draw_date": "2026-12-29",
       "rows": 2011,
-      "sha256": "9c43ada75ef0cee99736b2d4be28b0bd2665a11f86f2f21e973ced0b70df4e2e",
+      "sha256": "5424f3d96c37ee0136d3a85ecb8ace31d626a1341c29838c4bcbf57feaa78ef3",
       "size_bytes": 100335
     },
     "euromillions_winners.csv": {
@@ -48,40 +48,40 @@
       "latest_draw": 2011,
       "latest_draw_date": null,
       "rows": 2011,
-      "sha256": "32fce4383bd99eaadd4a2cf6a48028043c3808ce04aef00b69f79530d07bf225",
-      "size_bytes": 135679
+      "sha256": "dcf9edfa0df39e4bb20e52d1b2ee691ee43bcd69119b955217c9ff032e539e69",
+      "size_bytes": 135849
     },
     "irish_lotto_plus1_prizes.csv": {
       "file": "irish_lotto_plus1_prizes.csv",
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
-      "rows": 2753,
-      "sha256": "9f1c6257b2ab6bfbe33e990ec1e58ed2ee1fa58db6a266ff1bdc8141f1551a08",
-      "size_bytes": 216195
+      "rows": 2749,
+      "sha256": "a073eb782e055d0f82c421f5419f80374393cc6a2e284212c9b6b5c73ba84db0",
+      "size_bytes": 215972
     },
     "irish_lotto_plus1_results.csv": {
       "file": "irish_lotto_plus1_results.csv",
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
-      "rows": 2753,
-      "sha256": "bf62ae5635f30b46ef1478291ec45eff31e75d29f3cc1b467508ed26f3ea9878",
-      "size_bytes": 127433
+      "rows": 2749,
+      "sha256": "7651b4cd95d5fec552c1d077af56be8ad33b9a27c8aab991ed656ff4de462fec",
+      "size_bytes": 127248
     },
     "irish_lotto_plus2_prizes.csv": {
       "file": "irish_lotto_plus2_prizes.csv",
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
-      "rows": 2560,
-      "sha256": "e883363e3e07783cdd81cff49bac6fc9275056033996cba6f91dd93c178f5fe0",
-      "size_bytes": 200732
+      "rows": 2556,
+      "sha256": "c9fe65364e7d1a9874fd79b5e1e4910b67e677e7fa9c11ac60eadb58a9c57a34",
+      "size_bytes": 200511
     },
     "irish_lotto_plus2_results.csv": {
       "file": "irish_lotto_plus2_results.csv",
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
-      "rows": 2560,
-      "sha256": "cdd035aa9bff9b6336d808e71e290186029bbe8f1732b3d7cbd6521fc7e92662",
-      "size_bytes": 118572
+      "rows": 2556,
+      "sha256": "6709ca455d654bd0525fb1e501764d9657713978da0271517037c772af7da9e3",
+      "size_bytes": 118385
     },
     "irish_lotto_prizes.csv": {
       "file": "irish_lotto_prizes.csv",
@@ -176,24 +176,24 @@
       "latest_draw": 813,
       "latest_draw_date": null,
       "rows": 813,
-      "sha256": "3219ff40173f2848c4bab58f8d07efa688589317a6013ea4ccbae94c59122343",
-      "size_bytes": 95861
+      "sha256": "79ecec23fac5d3b505a6cee43e563c41cfcb8293b4bf7fc6704ecb9a9071372b",
+      "size_bytes": 95859
     },
     "set_for_life_results.csv": {
       "file": "set_for_life_results.csv",
       "latest_draw": 813,
       "latest_draw_date": "2026-12-28",
       "rows": 813,
-      "sha256": "edee2415120490593a46304c4e62b761655d00a759c2cb99e1ce426b5187686e",
-      "size_bytes": 50927
+      "sha256": "15e2c6e7521e541357f820fdbf843991db132549e35c96947546a7c2ed2494be",
+      "size_bytes": 51024
     },
     "thunderball_results.csv": {
       "file": "thunderball_results.csv",
       "latest_draw": 4035,
       "latest_draw_date": "2026-12-30",
       "rows": 4035,
-      "sha256": "292a4301c27305039122d7783deec7932c1716835c6722fcfc3e23d240d57393",
-      "size_bytes": 251711
+      "sha256": "e9c412645be81f78f8432684db3ea7218f55466c1949ee3f9f95c94bf8f16476",
+      "size_bytes": 251898
     }
   },
   "games": {
@@ -308,7 +308,7 @@
       "status": "current"
     }
   },
-  "generated_utc": "2026-12-31T00:01:40.088553Z",
+  "generated_utc": "2026-12-31T06:55:07.646602Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
