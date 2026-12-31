@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-31T06:55:07.646602Z"
+    "revision": "2026-12-31T07:23:00.874677Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -56,8 +56,8 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
       "rows": 2749,
-      "sha256": "a073eb782e055d0f82c421f5419f80374393cc6a2e284212c9b6b5c73ba84db0",
-      "size_bytes": 215972
+      "sha256": "c8b966b150636abdeaf8c234a188590fb892616c99b156444f72aa9e0a63dab9",
+      "size_bytes": 219320
     },
     "irish_lotto_plus1_results.csv": {
       "file": "irish_lotto_plus1_results.csv",
@@ -72,8 +72,8 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
       "rows": 2556,
-      "sha256": "c9fe65364e7d1a9874fd79b5e1e4910b67e677e7fa9c11ac60eadb58a9c57a34",
-      "size_bytes": 200511
+      "sha256": "63b2b1e6e7672ddb9e45c7ea05dc372d2b1c42e60c37a27ffa0c75fc3366eca7",
+      "size_bytes": 203121
     },
     "irish_lotto_plus2_results.csv": {
       "file": "irish_lotto_plus2_results.csv",
@@ -88,8 +88,8 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
       "rows": 3946,
-      "sha256": "87e249a337ea97f0f3f8bebb098f580309b18463389eb27662d3535f8098fd94",
-      "size_bytes": 305244
+      "sha256": "055ece7a58ada5a21762818764bf642dd22aab07d0d778e5de183642b234f112",
+      "size_bytes": 306847
     },
     "irish_lotto_raffles.csv": {
       "file": "irish_lotto_raffles.csv",
@@ -308,7 +308,7 @@
       "status": "current"
     }
   },
-  "generated_utc": "2026-12-31T06:55:07.646602Z",
+  "generated_utc": "2026-12-31T07:23:00.874677Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
