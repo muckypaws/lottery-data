@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2026-12-31T12:38:54.036322Z"
+    "revision": "2026-12-31T15:01:59.356357Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -88,8 +88,8 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
       "rows": 3946,
-      "sha256": "54dbc616258ed8cc8b38310b9522565bc2e4191d18e34260636deb9a160a8ae2",
-      "size_bytes": 307913
+      "sha256": "b0d50373d7f881e32d1502ad2fc7d40ba2569725481905fa943536a2f9637c27",
+      "size_bytes": 307937
     },
     "irish_lotto_raffles.csv": {
       "file": "irish_lotto_raffles.csv",
@@ -104,8 +104,8 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
       "rows": 3946,
-      "sha256": "43a4bab97685f3b91661f2642998ceb6843641d985b7a8d58956773068089502",
-      "size_bytes": 227416
+      "sha256": "2eab9ecc769f2e3e51b4d03722f0d801e7f9be9c7aec9313258bdaf3d78d2fe5",
+      "size_bytes": 227419
     },
     "lotto_hotpicks_prizes.csv": {
       "file": "lotto_hotpicks_prizes.csv",
@@ -308,7 +308,7 @@
       "status": "current"
     }
   },
-  "generated_utc": "2026-12-31T12:38:54.036322Z",
+  "generated_utc": "2026-12-31T15:01:59.356357Z",
   "schema_version": 3,
   "software": {
     "current_version": 1839,
