@@ -1,0 +1,16 @@
+{
+  "earliest_draw_date": "2011-01-06",
+  "files": {
+    "history": {
+      "sha256": "e9ca9f25f8dd84cc1b0f2a68b75b39e73a5595376e8b689a564d647fb1fc5bfc",
+      "size_bytes": 4990523
+    },
+    "recent": {
+      "sha256": "c787fc888941bd31d03249d882035408bf7c1458132e40df6736820130eb9366",
+      "size_bytes": 575613
+    }
+  },
+  "latest_draw_date": "2026-12-31",
+  "recent_from": "2025-12-31",
+  "schema_version": 1
+}

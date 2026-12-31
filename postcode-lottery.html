@@ -78,6 +78,10 @@ footer{max-width:1200px;margin:0 auto;padding:1rem;font-size:.86rem;opacity:.82}
 .small{font-size:.82rem;opacity:.8}
 @media(max-width:800px){.controls{grid-template-columns:1fr 1fr}#map{min-height:420px;height:65vh}}
 @media(max-width:520px){.controls{grid-template-columns:1fr}}
+section,.coverage{max-width:1200px;margin:auto;padding:0 1rem 1rem}
+#records{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem;margin-bottom:1rem}
+article{padding:1rem;border:1px solid #999;border-radius:.55rem}
+#map[hidden]{display:none}
 </style>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -112,14 +116,25 @@ footer{max-width:1200px;margin:0 auto;padding:1rem;font-size:.86rem;opacity:.82}
 </div>
 
 <div class="summary">
-<div class="stat"><strong id="postcodeCount">0</strong> winning postcodes</div>
-<div class="stat"><strong id="winCount">0</strong> recorded wins</div>
+<div class="stat"><strong id="postcodeCount">0</strong> postcode records</div>
+<div class="stat"><strong id="sectorCount">0</strong> sectors</div>
+<div class="stat"><strong id="winCount">0</strong> recorded draws by postcode or sector</div>
 <div class="stat">Latest draw: <strong id="latestDraw">—</strong></div>
 </div>
 
-<div id="status">Loading Postcode Lottery archive…</div>
+<div class="coverage">
+<strong id="range"></strong> Coverage varies by year and prize type. Earlier results may be incomplete.
+No match does not mean your postcode has never won.
+A sector award does not confirm a win for an individual postcode.
+<a href="https://www.postcodelottery.co.uk/results">Check official results</a>
+</div>
+<div id="status" role="status">Loading Postcode Lottery archive…</div>
+<div class="coverage"><button id="history" hidden>Search all history</button>
+<a href="#results" id="jump" hidden>View matching records</a></div>
 <div id="map" aria-label="Interactive map of winning Postcode Lottery postcodes"></div>
 
+<section id="results" hidden><h2>Matching records</h2>
+<div id="records"></div><button id="more">Show more records</button></section>
 <footer>
 <p>Marker colours indicate how recently a postcode has a recorded win in the selected period. Larger markers indicate postcodes with multiple recorded winning draws.</p>
 <p>Historical winning postcode frequency is not a measure of future winning probability. Ticket participation by postcode is not represented in this dataset.</p>
@@ -129,19 +144,13 @@ footer{max-width:1200px;margin:0 auto;padding:1rem;font-size:.86rem;opacity:.82}
 <script>
 "use strict";
 
-if (typeof L === "undefined") {
-    document.getElementById("status").textContent = "Unable to load the Leaflet mapping library.";
-    throw new Error("Leaflet JavaScript did not load");
-}
-
-const map = L.map("map",{preferCanvas:true}).setView([54.4,-3.2],6);
-
-L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{
+const map=typeof L==="undefined" ? null : L.map("map",{preferCanvas:true}).setView([54.4,-3.2],6);
+if(map) L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{
     maxZoom:19,
     attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
 }).addTo(map);
 
-const markerLayer=L.layerGroup().addTo(map);
+const markerLayer=map ? L.layerGroup().addTo(map) : null;
 
 let archive=null;
 let postcodeRows=[];
@@ -238,29 +247,19 @@ function cutoffDate(){
 
 function filteredRows(){
     const query=normalisePostcode(searchInput.value);
-    const cutoff=cutoffDate();
-
-    return postcodeRows.map(row=>{
-        const wins=Array.isArray(row.wins)
-            ? row.wins.filter(win=>{
-                const when=parseDate(win.date);
-                return !(cutoff&&when&&when<cutoff);
-            })
-            : [];
-
-        return {
-            ...row,
-            filteredWins:uniqueDrawWins(wins)
-        };
-    }).filter(row=>{
-        if(!row.filteredWins.length)return false;
-
-        if(query&&!normalisePostcode(row.postcode).startsWith(query)){
-            return false;
-        }
-
-        return true;
-    });
+    const cutoff=cutoffDate()?.toISOString().slice(0,10);
+    const rows=[];
+    for(const [postcode,location,latitude,longitude,wins] of postcodeRows){
+        const code=normalisePostcode(postcode);
+        const sector=/^[A-Z]{1,2}\d[A-Z\d]?\s+\d$/i.test(postcode);
+        const related=sector && /\d[A-Z]{2}$/.test(query) && query.slice(0,-2)===code;
+        if(query && !code.startsWith(query) && !related)continue;
+        const filteredWins=uniqueDrawWins(wins.filter(([day])=>!cutoff||day>=cutoff)
+            .map(([date,category,prize])=>({date,category,prize})));
+        if(filteredWins.length)rows.push({postcode,location,latitude,longitude,filteredWins,
+            sector,related,exact:code===query,mappable:!sector&&Number.isFinite(latitude)&&Number.isFinite(longitude)});
+    }
+    return rows;
 }
 
 function recencyDays(dateText){
@@ -300,6 +299,7 @@ function popupHtml(row){
     let knownCount=0;
 
     for(const win of wins){
+        if(win.prize==null||win.prize==="")continue;
         const prize=Number(win.prize);
 
         if(Number.isFinite(prize)){
@@ -356,10 +356,10 @@ function popupHtml(row){
         (row.location
             ? '<div class="popup-location">'+escapeHtml(row.location)+'</div>'
             : '')+
-        (hasMillionaireWin
+        (hasMillionaireWin&&!row.sector
             ? '<div class="popup-millionaire">★ Millionaire-winning postcode</div>'
             : '')+
-        summaryHtml+
+        (row.sector?"":summaryHtml)+
         (wins.length>1
             ? '<div class="small"><strong>Winning history</strong></div>'
             : '')+
@@ -367,54 +367,115 @@ function popupHtml(row){
     );
 }
 
+const byId=id=>document.getElementById(id);
+const pending={};
+let generation=0;
+
+async function loadFile(kind){
+    const meta=kind==="meta";
+    const hash=meta ? "" : archive.files[kind].sha256;
+    const url="postcode_lottery_map_"+kind+".json";
+    if(meta){
+        const response=await fetch(url,{cache:"no-cache"});
+        if(!response.ok)throw new Error("Metadata unavailable");
+        const data=await response.json();
+        if(data.schema_version!==1)throw new Error("Unsupported map format");
+        return data;
+    }
+    const integrity="sha256-"+btoa(String.fromCharCode(...hash.match(/../g).map(x=>parseInt(x,16))));
+    const response=await fetch(url+"?v="+hash,{cache:"force-cache",integrity});
+    if(!response.ok)throw new Error("Results unavailable");
+    return response.json();
+}
+
+function cached(kind){
+    if(!pending[kind]){
+        pending[kind]=loadFile(kind).catch(error=>{
+            delete pending[kind];
+            throw error;
+        });
+    }
+    return pending[kind];
+}
+
+function showRecords(rows){
+    let offset=0;
+    const more=byId("more");
+    function next(){
+        for(const row of rows.slice(offset,offset+24)){
+            const card=document.createElement("article");
+            const label=row.sector ? "Sector award only · individual postcode unconfirmed" :
+                row.exact ? "Exact postcode" : "Postcode record";
+            card.innerHTML='<strong>'+label+'</strong>'+(!row.mappable?" · Unmapped":"")+popupHtml(row);
+            byId("records").append(card);
+        }
+        offset+=24;
+        more.hidden=offset>=rows.length;
+    }
+    more.onclick=next;
+    next();
+}
+
+byId("history").onclick=()=>{
+    periodSelect.value="all";
+    return render();
+};
+
 async function render(){
-    if(!archive)return;
-
-    markerLayer.clearLayers();
-
-    const rows=filteredRows();
-
-    const totalWins=rows.reduce(
-        (sum,row)=>sum+uniqueDrawWins(row.filteredWins).length,
-        0
-    );
-
-    document.getElementById("postcodeCount").textContent=
-        rows.length.toLocaleString("en-GB");
-
-    document.getElementById("winCount").textContent=
-        totalWins.toLocaleString("en-GB");
-
-    document.getElementById("latestDraw").textContent=
-        archive.latest_draw_date||"—";
-
-    if(!rows.length){
-        statusElement.textContent=
-            "No winning postcodes match the selected filters.";
+    const current=++generation;
+    const period=periodSelect.value;
+    const full=period==="all"||Number(period)>365;
+    markerLayer?.clearLayers();
+    byId("records").replaceChildren();
+    byId("results").hidden=byId("jump").hidden=byId("history").hidden=true;
+    byId("map").hidden=true;
+    for(const id of ["postcodeCount","sectorCount","winCount"])byId(id).textContent="—";
+    statusElement.textContent=full?"Loading historical records…":"Loading recent records…";
+    try{
+        archive=await cached("meta");
+        if(current!==generation)return;
+        const data=await cached(full?"history":"recent");
+        if(current!==generation)return;
+        postcodeRows=data;
+    }catch(error){
+        if(current!==generation)return;
+        statusElement.textContent="Could not load verified map data. Reload the page to try again.";
         return;
     }
-
-    const rowsToMap=rows;
-
-    statusElement.textContent=
-        "Plotting "+
-        rowsToMap.length.toLocaleString("en-GB")+
-        " postcode"+
-        (rowsToMap.length===1?"":"s")+
-        "…";
-
+    const rows=filteredRows();
+    const sectors=rows.filter(row=>row.sector).length;
+    const totalWins=rows.reduce((sum,row)=>sum+row.filteredWins.length,0);
+    byId("postcodeCount").textContent=(rows.length-sectors).toLocaleString("en-GB");
+    byId("sectorCount").textContent=sectors.toLocaleString("en-GB");
+    byId("winCount").textContent=totalWins.toLocaleString("en-GB");
+    byId("latestDraw").textContent=archive.latest_draw_date||"—";
+    const first=archive.earliest_draw_date;
+    const start=cutoffDate()?.toISOString().slice(0,10);
+    byId("range").textContent=first ? "Archive spans "+formatWinDate(first)+" to "+
+        formatWinDate(archive.latest_draw_date)+". Showing results from "+
+        formatWinDate(start>first?start:first)+"." : "Archive empty.";
+    byId("history").hidden=period==="all"||!first||start<=first;
+    if(!rows.length){
+        statusElement.textContent="No matching records in the selected period.";
+        return;
+    }
+    byId("results").hidden=byId("jump").hidden=false;
+    showRecords(rows);
+    const rowsToMap=rows.filter(row=>row.mappable);
+    const note=rows.some(row=>row.related) ? "A sector award does not confirm an individual win. " : "";
+    if(!map||!rowsToMap.length){
+        statusElement.textContent=note+(!map?"Map unavailable. ":"No individual locations to plot. ")+
+            "See matching records below.";
+        return;
+    }
+    byId("map").hidden=false;
+    map.invalidateSize(false);
     const bounds=[];
     let plotted=0;
 
     for(const row of rowsToMap){
-        const coordinate=(
-            Number.isFinite(Number(row.latitude))&&
-            Number.isFinite(Number(row.longitude))
-        ) ? {lat:Number(row.latitude),lng:Number(row.longitude)} : null;
-
-        if(!coordinate)continue;
-
-        const uniqueWins=uniqueDrawWins(row.filteredWins);
+        const coordinate={lat:row.latitude,lng:row.longitude};
+        const uniqueWins=row.filteredWins;
 
         const latestWin=
             uniqueWins[0]?.date||
@@ -447,7 +508,7 @@ async function render(){
         );
 
         marker.bindPopup(
-            popupHtml(row),
+            ()=>popupHtml(row),
             {
                 maxWidth:380
             }
@@ -480,17 +541,17 @@ async function render(){
     );
 
     statusElement.textContent=
-        plotted.toLocaleString("en-GB")+
+        note+plotted.toLocaleString("en-GB")+
         " postcode marker"+
         (plotted===1?"":"s")+
-        " displayed.";
+        " displayed. "+(rows.length-plotted)+" unmapped records.";
 }
 
 function resetMap(){
     searchInput.value="";
     periodSelect.value="365";
 
-    map.setView(
+    map?.setView(
         [54.4,-3.2],
         6
     );
@@ -522,6 +583,7 @@ searchInput.addEventListener(
     }
 );
 
+if(map){
 const legend=L.control({
     position:"bottomright"
 });
@@ -547,45 +609,9 @@ legend.onAdd=function(){
 };
 
 legend.addTo(map);
+}
 
-fetch(
-    "postcode_lottery_map.json",
-    {
-        cache:"no-store"
-    }
-)
-.then(response=>{
-    if(!response.ok){
-        throw new Error(
-            "Archive returned HTTP "+response.status
-        );
-    }
-
-    return response.json();
-})
-.then(data=>{
-    archive=data;
-
-    postcodeRows=
-        Array.isArray(data.postcodes)
-            ? data.postcodes
-            : [];
-
-    document.getElementById("latestDraw").textContent=
-        data.latest_draw_date||"—";
-
-    requestAnimationFrame(()=>{
-        map.invalidateSize(false);
-        render();
-    });
-})
-.catch(error=>{
-    console.error(error);
-
-    statusElement.textContent=
-        "Unable to load postcode_lottery_map.json: "+
-        error.message;
-});
+render();
 </script>
 </body>
 </html>
