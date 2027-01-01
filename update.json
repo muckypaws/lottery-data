@@ -1,6 +1,6 @@
 {
   "data": {
-    "revision": "2027-01-01T19:33:16.234252Z"
+    "revision": "2027-01-01T20:37:07.059613Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
@@ -142,18 +142,18 @@
     "postcode_lottery_prizes.csv": {
       "file": "postcode_lottery_prizes.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-31",
-      "rows": 6593,
-      "sha256": "28b64f9d2b1cfb9d3aaf25e060cd431fcecb81d1d1f2017bb7e721bd5849a5c8",
-      "size_bytes": 187172
+      "latest_draw_date": "2027-01-01",
+      "rows": 6594,
+      "sha256": "8eff52b01dd513b78468ee01925bf99249ccf63a225849d34b1106456341d930",
+      "size_bytes": 187196
     },
     "postcode_lottery_results.csv": {
       "file": "postcode_lottery_results.csv",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-31",
-      "rows": 66282,
-      "sha256": "22d91ff4f28a6a6dad93d60aa6f028c121fa996424b0b8ef5b021cfc6f7d3572",
-      "size_bytes": 2986612
+      "latest_draw_date": "2027-01-01",
+      "rows": 66302,
+      "sha256": "54734fe978dd8136670241d1ddecd9eef3a9bcf70395c1cc78e1a985fb69e466",
+      "size_bytes": 2987527
     },
     "powerball_prizes.csv": {
       "file": "powerball_prizes.csv",
@@ -269,13 +269,13 @@
     },
     "postcode-lottery": {
       "display_name": "Postcode Lottery",
-      "expected_draw_date": "2026-12-31",
+      "expected_draw_date": "2027-01-01",
       "latest_draw": null,
-      "latest_draw_date": "2026-12-31",
+      "latest_draw_date": "2027-01-01",
       "prizes": "current",
       "publication_due_utc": "2027-01-01T21:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "powerball": {
       "display_name": "Powerball",
@@ -308,7 +308,7 @@
       "status": "not_due"
     }
   },
-  "generated_utc": "2027-01-01T19:33:16.234252Z",
+  "generated_utc": "2027-01-01T20:37:07.059613Z",
   "schema_version": 3,
   "software": {
     "current_version": 1900,
