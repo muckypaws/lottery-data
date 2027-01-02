@@ -2,15 +2,15 @@
   "earliest_draw_date": "2011-01-06",
   "files": {
     "history": {
-      "sha256": "dcb598a26d5f5c46fed93fd25a83d7239e0159b4291442ae9fac5974eabebd10",
-      "size_bytes": 5005137
+      "sha256": "c18ae8ce3743995ca88a5a2d7613ba73beb1a0f7324bf0e8f003091b79602ff4",
+      "size_bytes": 5006686
     },
     "recent": {
-      "sha256": "6abd27d317360661856b5d445140e181bbb2f034b01b875beb7a2301a15e5d96",
-      "size_bytes": 576089
+      "sha256": "84c0bafc01a538720e17d5be4ae475cbd3af6fb5b4434a26ea75d307d808be8b",
+      "size_bytes": 576181
     }
   },
-  "latest_draw_date": "2027-01-01",
-  "recent_from": "2026-01-01",
+  "latest_draw_date": "2027-01-02",
+  "recent_from": "2026-01-02",
   "schema_version": 1
 }
