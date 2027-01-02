@@ -1,55 +1,55 @@
 {
   "data": {
-    "revision": "2027-01-01T20:37:07.059613Z"
+    "revision": "2027-01-02T00:01:44.557034Z"
   },
   "files": {
     "euromillions_hotpicks_prizes.csv": {
       "file": "euromillions_hotpicks_prizes.csv",
-      "latest_draw": 2011,
+      "latest_draw": 2012,
       "latest_draw_date": null,
-      "rows": 2011,
-      "sha256": "ea8abfcadb84fecc82fca58e2c2fb3e7eeaabe722101ea3e902c91dec48e6295",
-      "size_bytes": 43736
+      "rows": 2012,
+      "sha256": "bb1cd7be8f5b882206d2221b07bb8ec86845d01df073e245a7444eae5d4cd823",
+      "size_bytes": 43807
     },
     "euromillions_hotpicks_results.csv": {
       "file": "euromillions_hotpicks_results.csv",
-      "latest_draw": 2011,
-      "latest_draw_date": "2026-12-29",
-      "rows": 2011,
-      "sha256": "92d5ccb453096e39c147c4a535fb35cba6efc7e30ed3bb6c417837a28ea246c8",
-      "size_bytes": 73732
+      "latest_draw": 2012,
+      "latest_draw_date": "2027-01-01",
+      "rows": 2012,
+      "sha256": "ad3c4ffd402998d61fc15cdd6e6470f65c696ff4c02f0b1a9c9f18168f875c60",
+      "size_bytes": 73776
     },
     "euromillions_prizes.csv": {
       "file": "euromillions_prizes.csv",
-      "latest_draw": 2011,
+      "latest_draw": 2012,
       "latest_draw_date": null,
-      "rows": 2011,
-      "sha256": "37923460c51dec387103dbd5a4193d1c6e855addf10db3f2591dc521c3b15522",
-      "size_bytes": 164393
+      "rows": 2012,
+      "sha256": "79e557b49bc30a4f1c0720c549b70871b1a51221637e28087235e4ca2204023b",
+      "size_bytes": 164467
     },
     "euromillions_raffles.csv": {
       "file": "euromillions_raffles.csv",
-      "latest_draw": 2011,
+      "latest_draw": 2012,
       "latest_draw_date": null,
-      "rows": 3313,
-      "sha256": "7ce7cfb42f0aec076f3f16573b76da50d3fef262c78b3cef2f1a9c98a68b2c26",
-      "size_bytes": 55685
+      "rows": 3314,
+      "sha256": "f3bf685269e590133294ee9037100a62a6d6c2b54aa0613a3e4dae005ece6d6e",
+      "size_bytes": 55702
     },
     "euromillions_results.csv": {
       "file": "euromillions_results.csv",
-      "latest_draw": 2011,
-      "latest_draw_date": "2026-12-29",
-      "rows": 2011,
-      "sha256": "5424f3d96c37ee0136d3a85ecb8ace31d626a1341c29838c4bcbf57feaa78ef3",
-      "size_bytes": 100335
+      "latest_draw": 2012,
+      "latest_draw_date": "2027-01-01",
+      "rows": 2012,
+      "sha256": "c11bc46e60ba71e57557e2102b53abf65423f8a7315b60d2d31e153eb53f2e38",
+      "size_bytes": 100387
     },
     "euromillions_winners.csv": {
       "file": "euromillions_winners.csv",
-      "latest_draw": 2011,
+      "latest_draw": 2012,
       "latest_draw_date": null,
-      "rows": 2011,
-      "sha256": "dcf9edfa0df39e4bb20e52d1b2ee691ee43bcd69119b955217c9ff032e539e69",
-      "size_bytes": 135849
+      "rows": 2012,
+      "sha256": "ff9ac814ce6957ab8296f00e1e69cba81a1c06801fe18f8cb2a3d28b88ff64fa",
+      "size_bytes": 135917
     },
     "irish_lotto_plus1_prizes.csv": {
       "file": "irish_lotto_plus1_prizes.csv",
@@ -189,33 +189,33 @@
     },
     "thunderball_results.csv": {
       "file": "thunderball_results.csv",
-      "latest_draw": 4035,
-      "latest_draw_date": "2026-12-30",
-      "rows": 4035,
-      "sha256": "e9c412645be81f78f8432684db3ea7218f55466c1949ee3f9f95c94bf8f16476",
-      "size_bytes": 251898
+      "latest_draw": 4036,
+      "latest_draw_date": "2027-01-01",
+      "rows": 4036,
+      "sha256": "727fb7b90e859bd4751505f60d03f5a3dad9c6350499b80feb0fb1b87dcd801f",
+      "size_bytes": 251957
     }
   },
   "games": {
     "euromillions": {
       "display_name": "EuroMillions",
-      "expected_draw_date": "2026-12-29",
-      "latest_draw": 2011,
-      "latest_draw_date": "2026-12-29",
+      "expected_draw_date": "2027-01-01",
+      "latest_draw": 2012,
+      "latest_draw_date": "2027-01-01",
       "prizes": "current",
       "publication_due_utc": "2027-01-01T23:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "euromillions-hotpicks": {
       "display_name": "EuroMillions HotPicks",
-      "expected_draw_date": "2026-12-29",
-      "latest_draw": 2011,
-      "latest_draw_date": "2026-12-29",
+      "expected_draw_date": "2027-01-01",
+      "latest_draw": 2012,
+      "latest_draw_date": "2027-01-01",
       "prizes": "current",
       "publication_due_utc": "2027-01-01T23:15:00Z",
       "results": "current",
-      "status": "not_due"
+      "status": "current"
     },
     "irish-lotto": {
       "display_name": "Irish Lotto",
@@ -223,9 +223,9 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
       "prizes": "current",
-      "publication_due_utc": "2026-12-30T22:15:00Z",
+      "publication_due_utc": "2027-01-02T22:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "irish-lotto-plus1": {
       "display_name": "Irish Lotto Plus 1",
@@ -233,9 +233,9 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
       "prizes": "current",
-      "publication_due_utc": "2026-12-30T22:15:00Z",
+      "publication_due_utc": "2027-01-02T22:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "irish-lotto-plus2": {
       "display_name": "Irish Lotto Plus 2",
@@ -243,9 +243,9 @@
       "latest_draw": null,
       "latest_draw_date": "2026-12-30",
       "prizes": "current",
-      "publication_due_utc": "2026-12-30T22:15:00Z",
+      "publication_due_utc": "2027-01-02T22:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "lotto": {
       "display_name": "Lotto",
@@ -253,9 +253,9 @@
       "latest_draw": 3237,
       "latest_draw_date": "2026-12-30",
       "prizes": "current",
-      "publication_due_utc": "2026-12-30T22:15:00Z",
+      "publication_due_utc": "2027-01-02T22:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "lotto-hotpicks": {
       "display_name": "Lotto HotPicks",
@@ -263,9 +263,9 @@
       "latest_draw": 3237,
       "latest_draw_date": "2026-12-30",
       "prizes": "current",
-      "publication_due_utc": "2026-12-30T22:15:00Z",
+      "publication_due_utc": "2027-01-02T22:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "postcode-lottery": {
       "display_name": "Postcode Lottery",
@@ -273,9 +273,9 @@
       "latest_draw": null,
       "latest_draw_date": "2027-01-01",
       "prizes": "current",
-      "publication_due_utc": "2027-01-01T21:15:00Z",
+      "publication_due_utc": "2027-01-02T21:15:00Z",
       "results": "current",
-      "status": "current"
+      "status": "not_due"
     },
     "powerball": {
       "display_name": "Powerball",
@@ -299,16 +299,16 @@
     },
     "thunderball": {
       "display_name": "Thunderball",
-      "expected_draw_date": "2026-12-30",
-      "latest_draw": 4035,
-      "latest_draw_date": "2026-12-30",
+      "expected_draw_date": "2027-01-01",
+      "latest_draw": 4036,
+      "latest_draw_date": "2027-01-01",
       "prizes": "not_applicable",
-      "publication_due_utc": "2027-01-01T22:15:00Z",
+      "publication_due_utc": "2027-01-02T22:15:00Z",
       "results": "current",
       "status": "not_due"
     }
   },
-  "generated_utc": "2027-01-01T20:37:07.059613Z",
+  "generated_utc": "2027-01-02T00:01:44.557034Z",
   "schema_version": 3,
   "software": {
     "current_version": 1900,

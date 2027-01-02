@@ -255,8 +255,8 @@ function filteredRows(){
         const related=sector && /\d[A-Z]{2}$/.test(query) && query.slice(0,-2)===code;
         if(query && !code.startsWith(query) && !related)continue;
         const filteredWins=uniqueDrawWins(wins.filter(([day])=>!cutoff||day>=cutoff)
-            .map(([date,category,prize])=>({date,category,prize})));
-        if(filteredWins.length)rows.push({postcode,location,latitude,longitude,filteredWins,
+            .map(([date,category,prize,place=location])=>({date,category,prize,location:place})));
+        if(filteredWins.length)rows.push({postcode,latitude,longitude,filteredWins,
             sector,related,exact:code===query,mappable:!sector&&Number.isFinite(latitude)&&Number.isFinite(longitude)});
     }
     return rows;
@@ -292,6 +292,10 @@ function isMillionaireWin(win){
 
 function popupHtml(row){
     const wins=uniqueDrawWins(row.filteredWins||row.wins||[]);
+    // Only use visible wins, newest first. An explicit null is an unknown place.
+    const locations=[...new Set(wins.map(win=>win.location).filter(Boolean))];
+    const [heading,...aliases]=locations;
+    const showPlaces=locations.length>1 || (heading && wins.some(win=>!win.location));
     const winCount=wins.length;
     const hasMillionaireWin=wins.some(isMillionaireWin);
 
@@ -347,15 +351,17 @@ function popupHtml(row){
         (win.category
             ? ' · '+escapeHtml(win.category)
             : '')+
+        (showPlaces ? '<br>'+escapeHtml(win.location||"Location not recorded") : '')+
         '<br>'+money(win.prize)+
         '</div>'
     ).join("");
 
     return (
         '<div class="popup-title">'+escapeHtml(row.postcode)+'</div>'+
-        (row.location
-            ? '<div class="popup-location">'+escapeHtml(row.location)+'</div>'
-            : '')+
+        '<div class="popup-location">'+escapeHtml(heading||"Location not recorded")+
+        (aliases.length ? '<div class="small">Also recorded as '+
+            escapeHtml(new Intl.ListFormat("en-GB").format(aliases))+'</div>' : '')+
+        '</div>'+
         (hasMillionaireWin&&!row.sector
             ? '<div class="popup-millionaire">★ Millionaire-winning postcode</div>'
             : '')+
